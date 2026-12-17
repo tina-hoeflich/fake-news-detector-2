@@ -1,19 +1,6 @@
 [
   {
-    "claim": "By Micah Zimmerman – Dec 17, 2026 at 4:10AM ESTShareSummarize with AIKey PointsThe Federal Reserve raised rates to 4% to 4",
-    "source_url": "https://www.fool.com/investing/2026/12/17/is-a-recession-coming-in-2027-3-recession-resistant-consumer-stocks-to-own-either-way/",
-    "source_domain": "fool.com",
-    "article_title": "Is a Recession Coming in 2027? 3 Recession-Resistant Consumer Stocks to Own Either Way. | The Motley",
-    "risk_score": 0.1,
-    "risk_category": "LOW",
-    "has_factcheck": false,
-    "factcheck_rating": null,
-    "factcheck_source": null,
-    "source_type": "unknown",
-    "checked_at": "2026-12-17T12:32:44.735690"
-  },
-  {
-    "claim": "25%, and said economic activity is &quot;expanding at a strong pace",
+    "claim": "Payrolls slipped by 6,000 jobs in November, yet the unemployment rate held at 4%, down from 4",
     "source_url": "https://www.fool.com/investing/2026/12/17/is-a-recession-coming-in-2027-3-recession-resistant-consumer-stocks-to-own-either-way/",
     "source_domain": "fool.com",
     "article_title": "Is a Recession Coming in 2027? 3 Recession-Resistant Consumer Stocks to Own Either Way. | The Motley",
@@ -23,10 +10,10 @@
     "factcheck_rating": null,
     "factcheck_source": null,
     "source_type": "unknown",
-    "checked_at": "2026-12-17T12:32:44.842550"
+    "checked_at": "2026-12-17T21:51:50.204635"
   },
   {
-    "claim": "2% unemployment rate in 2027, although the gloomiest participant sees growth of just 1",
+    "claim": "Fed Chair Kevin Warsh said at his press conference that third-quarter growth ran above a 4% annual rate and that &quot;consumer spending remains resilient",
     "source_url": "https://www.fool.com/investing/2026/12/17/is-a-recession-coming-in-2027-3-recession-resistant-consumer-stocks-to-own-either-way/",
     "source_domain": "fool.com",
     "article_title": "Is a Recession Coming in 2027? 3 Recession-Resistant Consumer Stocks to Own Either Way. | The Motley",
@@ -36,7 +23,20 @@
     "factcheck_rating": null,
     "factcheck_source": null,
     "source_type": "unknown",
-    "checked_at": "2026-12-17T12:32:44.912345"
+    "checked_at": "2026-12-17T21:51:50.308047"
+  },
+  {
+    "claim": "7% still leaves roughly 84% odds of avoiding one by that model",
+    "source_url": "https://www.fool.com/investing/2026/12/17/is-a-recession-coming-in-2027-3-recession-resistant-consumer-stocks-to-own-either-way/",
+    "source_domain": "fool.com",
+    "article_title": "Is a Recession Coming in 2027? 3 Recession-Resistant Consumer Stocks to Own Either Way. | The Motley",
+    "risk_score": 0,
+    "risk_category": "LOW",
+    "has_factcheck": false,
+    "factcheck_rating": null,
+    "factcheck_source": null,
+    "source_type": "unknown",
+    "checked_at": "2026-12-17T21:51:50.380367"
   },
   {
     "claim": "The CSO recorded nearly 27,000 new homes in the first nine months of 2026, up more than 10% on the same period last year and continuing a broader upward trend",
@@ -49,10 +49,10 @@
     "factcheck_rating": null,
     "factcheck_source": null,
     "source_type": "unknown",
-    "checked_at": "2026-12-17T12:32:50.934371"
+    "checked_at": "2026-12-17T21:51:54.696477"
   },
   {
-    "claim": "40%) now has a claim to being a value stock",
+    "claim": "75%) now has a claim to being a value stock",
     "source_url": "https://www.fool.com/investing/2026/12/17/nvidia-trades-for-less-than-10-times-forward-earnings-while-growing-revenue-103-is-it-the-bargain-of-the-decade/",
     "source_domain": "fool.com",
     "article_title": "Nvidia Trades for Less Than 8 Times Forward Earnings While Growing Revenue 103%. Is It the Bargain o",
@@ -62,7 +62,7 @@
     "factcheck_rating": null,
     "factcheck_source": null,
     "source_type": "unknown",
-    "checked_at": "2026-12-17T12:32:51.047606"
+    "checked_at": "2026-12-17T21:51:55.011696"
   },
   {
     "claim": "Nvidia&#x27;s revenue skyrocketed 103% year over year in the third quarter of fiscal 2027",
@@ -75,10 +75,10 @@
     "factcheck_rating": null,
     "factcheck_source": null,
     "source_type": "unknown",
-    "checked_at": "2026-12-17T12:32:51.152335"
+    "checked_at": "2026-12-17T21:51:55.086642"
   },
   {
-    "claim": "40%)NASDAQ · As of 4:00 PM ET 12/16/26Premium FeatureMoneyball Superscore97/100Key data pointsMarket capMarket cap calculated using publicly traded shares outstanding only",
+    "claim": "75%)NASDAQ · As of 4:00 PM ET 12/17/26Premium FeatureMoneyball Superscore97/100Key data pointsMarket capMarket cap calculated using publicly traded shares outstanding only",
     "source_url": "https://www.fool.com/investing/2026/12/17/nvidia-trades-for-less-than-10-times-forward-earnings-while-growing-revenue-103-is-it-the-bargain-of-the-decade/",
     "source_domain": "fool.com",
     "article_title": "Nvidia Trades for Less Than 8 Times Forward Earnings While Growing Revenue 103%. Is It the Bargain o",
@@ -88,7 +88,33 @@
     "factcheck_rating": null,
     "factcheck_source": null,
     "source_type": "unknown",
-    "checked_at": "2026-12-17T12:32:51.261687"
+    "checked_at": "2026-12-17T21:51:55.159172"
+  },
+  {
+    "claim": "Siegmund hält sich alle Optionen offen, doch ein neuer Gerichtsbeschluss gegen Sellners „Institut“ bringt die Regierung in Erklärungsnot",
+    "source_url": "https://correctiv.org/aktuelles/afd/2026/12/17/siegmund-sellner-remigration-institut-magdeburg/",
+    "source_domain": "correctiv.org",
+    "article_title": "AfD: Sellners Verfassungsfeindlichkeit wird Problem für Siegmund",
+    "risk_score": 0.1,
+    "risk_category": "LOW",
+    "has_factcheck": false,
+    "factcheck_rating": null,
+    "factcheck_source": null,
+    "source_type": "factcheck",
+    "checked_at": "2026-12-17T21:52:00.563645"
+  },
+  {
+    "claim": "Dezember 2026 Martin Sellner bringt sein verfassungswidriges „Remigrationskonzept“ immer wieder ins Spiel",
+    "source_url": "https://correctiv.org/aktuelles/afd/2026/12/17/siegmund-sellner-remigration-institut-magdeburg/",
+    "source_domain": "correctiv.org",
+    "article_title": "AfD: Sellners Verfassungsfeindlichkeit wird Problem für Siegmund",
+    "risk_score": 0.1,
+    "risk_category": "LOW",
+    "has_factcheck": false,
+    "factcheck_rating": null,
+    "factcheck_source": null,
+    "source_type": "factcheck",
+    "checked_at": "2026-12-17T21:52:00.646440"
   },
   {
     "claim": "[DEBUNKED] Regierung prüft Gesetzesänderung gegen Russlands Schattenflotte",
@@ -101,7 +127,7 @@
     "factcheck_rating": "FALSE - Debunked by fact-checkers",
     "factcheck_source": "correctiv.org",
     "source_type": "factcheck",
-    "checked_at": "2026-12-17T12:32:55.884016"
+    "checked_at": "2026-12-17T21:52:01.334917"
   },
   {
     "claim": "Die Forderung beläuft sich auf 2,27 Milliarden Euro, der Betrag dürfte noch steigen",
@@ -114,7 +140,7 @@
     "factcheck_rating": null,
     "factcheck_source": null,
     "source_type": "factcheck",
-    "checked_at": "2026-12-17T12:32:56.646949"
+    "checked_at": "2026-12-17T21:52:01.998649"
   },
   {
     "claim": "&nbsp; Nie wieder sprachlos an Weihnachten Geben Sie Konter, wenn populistische Sprüche fallen",
@@ -127,7 +153,7 @@
     "factcheck_rating": null,
     "factcheck_source": null,
     "source_type": "factcheck",
-    "checked_at": "2026-12-17T12:32:56.720447"
+    "checked_at": "2026-12-17T21:52:02.069190"
   },
   {
     "claim": "Vorname (optional)Name (optional)E-Mail-Adresse(erforderlich)Anmelden ⓘ Mit der Anmeldung willigen Sie in die Verarbeitung Ihrer Daten gemäß unserer Datenschutzerklärung ein",
@@ -140,7 +166,7 @@
     "factcheck_rating": null,
     "factcheck_source": null,
     "source_type": "factcheck",
-    "checked_at": "2026-12-17T12:32:56.788525"
+    "checked_at": "2026-12-17T21:52:02.138858"
   },
   {
     "claim": "Auf einer außerordentlichen Sitzung am Mittwochmorgen votierte das Gremium für das Projekt, bestätigte der Konzern im Anschluss an das Treffen",
@@ -153,7 +179,7 @@
     "factcheck_rating": null,
     "factcheck_source": null,
     "source_type": "factcheck",
-    "checked_at": "2026-12-17T12:32:57.457869"
+    "checked_at": "2026-12-17T21:52:02.891328"
   },
   {
     "claim": "(Aufnahme September 2026) Am Tag vor dem Treffen der Aufsichtsräte hatten nach Angaben hochrangiger Kreise die Chancen auf eine Einigung schlecht gestanden",
@@ -166,7 +192,7 @@
     "factcheck_rating": null,
     "factcheck_source": null,
     "source_type": "factcheck",
-    "checked_at": "2026-12-17T12:32:57.528660"
+    "checked_at": "2026-12-17T21:52:02.965022"
   },
   {
     "claim": "Nie wieder sprachlos an Weihnachten Geben Sie Konter, wenn populistische Sprüche fallen",
@@ -179,7 +205,7 @@
     "factcheck_rating": null,
     "factcheck_source": null,
     "source_type": "factcheck",
-    "checked_at": "2026-12-17T12:32:57.598287"
+    "checked_at": "2026-12-17T21:52:03.045582"
   },
   {
     "claim": "Das Verwaltungsgericht Köln lehnte laut Redaktionsnetzwerk Deutschland eine Verschiebung der für den 10",
@@ -192,7 +218,7 @@
     "factcheck_rating": null,
     "factcheck_source": null,
     "source_type": "factcheck",
-    "checked_at": "2026-12-17T12:32:58.860152"
+    "checked_at": "2026-12-17T21:52:04.291608"
   },
   {
     "claim": "90 12051 Berlin Fax: +49 (0) 30 – 555 780 2 20 Büro Berlin Singerstraße 109 10179 Berlin Buchladen Essen Akazienallee 10 45127 Essen Online-Shop Jugendredaktion Salon5 Alle Standorte CORRECTIV",
@@ -205,7 +231,7 @@
     "factcheck_rating": null,
     "factcheck_source": null,
     "source_type": "factcheck",
-    "checked_at": "2026-12-17T12:32:59.424459"
+    "checked_at": "2026-12-17T21:52:04.859461"
   },
   {
     "claim": "&nbsp; Rohheitsdelikte sind eine offizielle Kategorie der Polizeilichen Kriminalstatistik (PKS)",
@@ -218,7 +244,7 @@
     "factcheck_rating": null,
     "factcheck_source": null,
     "source_type": "factcheck",
-    "checked_at": "2026-12-17T12:33:00.092901"
+    "checked_at": "2026-12-17T21:52:05.627697"
   },
   {
     "claim": "Alle Bundesländer erheben diese Kategorie für den Tatort Schule",
@@ -231,7 +257,7 @@
     "factcheck_rating": null,
     "factcheck_source": null,
     "source_type": "factcheck",
-    "checked_at": "2026-12-17T12:33:00.162629"
+    "checked_at": "2026-12-17T21:52:05.712553"
   },
   {
     "claim": "Damit sind inzwischen mit 36 Prozent mehr als ein Drittel aller in Schulen polizeilich registrierten Straftaten an Schulen Rohheitsdelikte",
@@ -244,7 +270,7 @@
     "factcheck_rating": null,
     "factcheck_source": null,
     "source_type": "factcheck",
-    "checked_at": "2026-12-17T12:33:00.236352"
+    "checked_at": "2026-12-17T21:52:05.781994"
   },
   {
     "claim": "50Hertz bestätigt gegenüber CORRECTIV, dass Cyberattacken und Einbrüche zugenommen haben",
@@ -257,7 +283,7 @@
     "factcheck_rating": null,
     "factcheck_source": null,
     "source_type": "factcheck",
-    "checked_at": "2026-12-17T12:33:01.000089"
+    "checked_at": "2026-12-17T21:52:06.436019"
   },
   {
     "claim": "[DEBUNKED] Zwei Jahre gegen Desinformation mit der Jugendfeuerwehr: Das Projekt Brandherd Desinformation zieht positive Bilanz - correctiv.org",
@@ -270,7 +296,7 @@
     "factcheck_rating": "FALSE - Debunked by fact-checkers",
     "factcheck_source": "correctiv.org",
     "source_type": "factcheck",
-    "checked_at": "2026-12-17T12:33:01.494907"
+    "checked_at": "2026-12-17T21:52:06.933998"
   },
   {
     "claim": "Laut der Qurium-Analyse, die CORRECTIV vorab einsehen konnte, nahmen die Angreifer außerdem in kurzer Zeit dutzende weitere Organisationen aus der Ukraine und anderen Ländern ins Visier – oft mit Erfolg",
@@ -283,7 +309,7 @@
     "factcheck_rating": null,
     "factcheck_source": null,
     "source_type": "factcheck",
-    "checked_at": "2026-12-17T12:33:02.159379"
+    "checked_at": "2026-12-17T21:52:07.701744"
   },
   {
     "claim": "&nbsp; Nie wieder sprachlos an Weihnachten Geben Sie Konter, wenn populistische Sprüche fallen",
@@ -296,7 +322,7 @@
     "factcheck_rating": null,
     "factcheck_source": null,
     "source_type": "factcheck",
-    "checked_at": "2026-12-17T12:33:02.229506"
+    "checked_at": "2026-12-17T21:52:07.775842"
   },
   {
     "claim": "Vorname (optional)Name (optional)E-Mail-Adresse(erforderlich)Anmelden ⓘ Mit der Anmeldung willigen Sie in die Verarbeitung Ihrer Daten gemäß unserer Datenschutzerklärung ein",
@@ -309,7 +335,7 @@
     "factcheck_rating": null,
     "factcheck_source": null,
     "source_type": "factcheck",
-    "checked_at": "2026-12-17T12:33:02.301024"
+    "checked_at": "2026-12-17T21:52:07.804954"
   },
   {
     "claim": "Erst vor einem halben Jahr verkündete FEAAM, im Rahmen des Elapsed-Projekts und zusammen mit der Bundeswehr-Uni einen Elektromotor für leichte Luftfahrzeuge entwickelt zu haben",
@@ -322,7 +348,7 @@
     "factcheck_rating": null,
     "factcheck_source": null,
     "source_type": "factcheck",
-    "checked_at": "2026-12-17T12:33:02.964534"
+    "checked_at": "2026-12-17T21:52:08.563711"
   },
   {
     "claim": "Zeitgleich entwickelte das chinesisch-deutsche Forschungszentrum unter Beteiligung der FEAAM laut Medienberichten einen miniaturisierten Motor, der in Drohnen Anwendung finden könnte",
@@ -335,7 +361,7 @@
     "factcheck_rating": null,
     "factcheck_source": null,
     "source_type": "factcheck",
-    "checked_at": "2026-12-17T12:33:03.030258"
+    "checked_at": "2026-12-17T21:52:08.637911"
   },
   {
     "claim": "Nie wieder sprachlos an Weihnachten Geben Sie Konter, wenn populistische Sprüche fallen",
@@ -348,7 +374,7 @@
     "factcheck_rating": null,
     "factcheck_source": null,
     "source_type": "factcheck",
-    "checked_at": "2026-12-17T12:33:03.099785"
+    "checked_at": "2026-12-17T21:52:08.710715"
   },
   {
     "claim": "Zwar verfügt sie im Parlament über keine eigenständige Mehrheit und ist für Gesetzesvorhaben auf die Mithilfe anderer Parteien angewiesen",
@@ -361,7 +387,7 @@
     "factcheck_rating": null,
     "factcheck_source": null,
     "source_type": "factcheck",
-    "checked_at": "2026-12-17T12:33:03.768424"
+    "checked_at": "2026-12-17T21:52:09.379199"
   },
   {
     "claim": "Nie wieder sprachlos an Weihnachten Geben Sie Konter, wenn populistische Sprüche fallen",
@@ -374,7 +400,7 @@
     "factcheck_rating": null,
     "factcheck_source": null,
     "source_type": "factcheck",
-    "checked_at": "2026-12-17T12:33:05.031947"
+    "checked_at": "2026-12-17T21:52:10.627823"
   },
   {
     "claim": "Vorname (optional)Name (optional)E-Mail-Adresse(erforderlich)Anmelden ⓘ Mit der Anmeldung willigen Sie in die Verarbeitung Ihrer Daten gemäß unserer Datenschutzerklärung ein",
@@ -387,332 +413,345 @@
     "factcheck_rating": null,
     "factcheck_source": null,
     "source_type": "factcheck",
-    "checked_at": "2026-12-17T12:33:05.105618"
+    "checked_at": "2026-12-17T21:52:10.703906"
   },
   {
-    "claim": "Nach Angaben von Human Rights Watch wurden seit 2023 vier Fälle dokumentiert, in denen tadschikische Oppositionsaktivisten nach ihrer Abschiebung aus Deutschland in Tadschikistan inhaftiert wurden",
-    "source_url": "https://correctiv.org/aktuelles/international/2026/12/10/ein-kleiner-staat-mit-grosser-reichweite-tadschikistans-transnationale-repressionen/",
-    "source_domain": "correctiv.org",
-    "article_title": "Ein kleiner Staat mit großer Reichweite: Tadschikistans transnationale Repressionen - correctiv.org",
-    "risk_score": 0,
-    "risk_category": "LOW",
-    "has_factcheck": false,
-    "factcheck_rating": null,
-    "factcheck_source": null,
+    "claim": "[DEBUNKED] Frau im Bus bespuckt? Facebook zeigt KI-Hinweis zum Video",
+    "source_url": "https://www.mimikama.org/frau-im-bus-bespuckt-video/?pk_campaign=feed&#038;pk_kwd=frau-im-bus-bespuckt-video",
+    "source_domain": "www.mimikama.org",
+    "article_title": "Frau im Bus bespuckt? Facebook zeigt KI-Hinweis zum Video",
+    "risk_score": 0.9,
+    "risk_category": "HIGH",
+    "has_factcheck": true,
+    "factcheck_rating": "FALSE - Debunked by fact-checkers",
+    "factcheck_source": "www.mimikama.org",
     "source_type": "factcheck",
-    "checked_at": "2026-12-17T12:33:05.871690"
+    "checked_at": "2026-12-17T21:52:11.409903"
   },
   {
-    "claim": "&nbsp; Tadschikistans Vorgehen gegen Regimekritiker Nie wieder sprachlos an Weihnachten Geben Sie Konter, wenn populistische Sprüche fallen",
-    "source_url": "https://correctiv.org/aktuelles/international/2026/12/10/ein-kleiner-staat-mit-grosser-reichweite-tadschikistans-transnationale-repressionen/",
-    "source_domain": "correctiv.org",
-    "article_title": "Ein kleiner Staat mit großer Reichweite: Tadschikistans transnationale Repressionen - correctiv.org",
+    "claim": "[DEBUNKED] 287 Polizisten nach Sachsen-Anhalt? Die Zahl ist falsch",
+    "source_url": "https://www.mimikama.org/287-polizisten-versetzung-sachsen-anhalt-siegmund/?pk_campaign=feed&#038;pk_kwd=287-polizisten-versetzung-sachsen-anhalt-siegmund",
+    "source_domain": "www.mimikama.org",
+    "article_title": "287 Polizisten nach Sachsen-Anhalt? Die Zahl ist falsch",
+    "risk_score": 0.9,
+    "risk_category": "HIGH",
+    "has_factcheck": true,
+    "factcheck_rating": "FALSE - Debunked by fact-checkers",
+    "factcheck_source": "www.mimikama.org",
+    "source_type": "factcheck",
+    "checked_at": "2026-12-17T21:52:12.098158"
+  },
+  {
+    "claim": "[DEBUNKED] Hat von der Leyen ein Propagandaposter gepostet?",
+    "source_url": "https://www.mimikama.org/von-der-leyen-instagram-propagandaposter-achse/?pk_campaign=feed&#038;pk_kwd=von-der-leyen-instagram-propagandaposter-achse",
+    "source_domain": "www.mimikama.org",
+    "article_title": "Hat von der Leyen ein Propagandaposter gepostet?",
+    "risk_score": 0.9,
+    "risk_category": "HIGH",
+    "has_factcheck": true,
+    "factcheck_rating": "FALSE - Debunked by fact-checkers",
+    "factcheck_source": "www.mimikama.org",
+    "source_type": "factcheck",
+    "checked_at": "2026-12-17T21:52:12.807307"
+  },
+  {
+    "claim": "[DEBUNKED] Bodycam-Video aus Florida – Iesha Field wurde festgenommen",
+    "source_url": "https://www.mimikama.org/bodycam-video-florida-iesha-field/?pk_campaign=feed&#038;pk_kwd=bodycam-video-florida-iesha-field",
+    "source_domain": "www.mimikama.org",
+    "article_title": "Bodycam-Video aus Florida – Iesha Field wurde festgenommen",
+    "risk_score": 0.9,
+    "risk_category": "HIGH",
+    "has_factcheck": true,
+    "factcheck_rating": "FALSE - Debunked by fact-checkers",
+    "factcheck_source": "www.mimikama.org",
+    "source_type": "factcheck",
+    "checked_at": "2026-12-17T21:52:13.509408"
+  },
+  {
+    "claim": "[DEBUNKED] „rnicrosoft“ statt Microsoft – Phishing erkennen",
+    "source_url": "https://www.mimikama.org/rnicrosoft-microsoft-phishing-anmeldung/?pk_campaign=feed&#038;pk_kwd=rnicrosoft-microsoft-phishing-anmeldung",
+    "source_domain": "www.mimikama.org",
+    "article_title": "„rnicrosoft“ statt Microsoft – Phishing erkennen",
+    "risk_score": 0.9,
+    "risk_category": "HIGH",
+    "has_factcheck": true,
+    "factcheck_rating": "FALSE - Debunked by fact-checkers",
+    "factcheck_source": "www.mimikama.org",
+    "source_type": "factcheck",
+    "checked_at": "2026-12-17T21:52:14.384363"
+  },
+  {
+    "claim": "[DEBUNKED] Wie Suchbegriffe die Zahlen zu Desinformation verändern",
+    "source_url": "https://www.mimikama.org/desinformation-messen-suchbegriffe/?pk_campaign=feed&#038;pk_kwd=desinformation-messen-suchbegriffe",
+    "source_domain": "www.mimikama.org",
+    "article_title": "Wie Suchbegriffe die Zahlen zu Desinformation verändern",
+    "risk_score": 0.9,
+    "risk_category": "HIGH",
+    "has_factcheck": true,
+    "factcheck_rating": "FALSE - Debunked by fact-checkers",
+    "factcheck_source": "www.mimikama.org",
+    "source_type": "factcheck",
+    "checked_at": "2026-12-17T21:52:15.098161"
+  },
+  {
+    "claim": "Wer keine Zahlung in Auftrag gegeben hat, möchte eine Abbuchung womöglich sofort verhindern",
+    "source_url": "https://www.mimikama.org/falscher-wko-anruf-zahlung-reserviert-taste-1/?pk_campaign=feed&#038;pk_kwd=falscher-wko-anruf-zahlung-reserviert-taste-1",
+    "source_domain": "www.mimikama.org",
+    "article_title": "Falscher WKO-Anruf – nicht die 1 drücken",
     "risk_score": 0.1,
     "risk_category": "LOW",
     "has_factcheck": false,
     "factcheck_rating": null,
     "factcheck_source": null,
     "source_type": "factcheck",
-    "checked_at": "2026-12-17T12:33:05.941778"
+    "checked_at": "2026-12-17T21:52:15.891084"
   },
   {
-    "claim": "Vorname (optional)Name (optional)E-Mail-Adresse(erforderlich)Anmelden ⓘ Mit der Anmeldung willigen Sie in die Verarbeitung Ihrer Daten gemäß unserer Datenschutzerklärung ein",
-    "source_url": "https://correctiv.org/aktuelles/international/2026/12/10/ein-kleiner-staat-mit-grosser-reichweite-tadschikistans-transnationale-repressionen/",
-    "source_domain": "correctiv.org",
-    "article_title": "Ein kleiner Staat mit großer Reichweite: Tadschikistans transnationale Repressionen - correctiv.org",
+    "claim": "Für Rückfragen empfiehlt Watchlist Internet, die Telefonnummer der zuständigen Wirtschaftskammer selbst auf der offiziellen Website nachzuschlagen",
+    "source_url": "https://www.mimikama.org/falscher-wko-anruf-zahlung-reserviert-taste-1/?pk_campaign=feed&#038;pk_kwd=falscher-wko-anruf-zahlung-reserviert-taste-1",
+    "source_domain": "www.mimikama.org",
+    "article_title": "Falscher WKO-Anruf – nicht die 1 drücken",
     "risk_score": 0,
     "risk_category": "LOW",
     "has_factcheck": false,
     "factcheck_rating": null,
     "factcheck_source": null,
     "source_type": "factcheck",
-    "checked_at": "2026-12-17T12:33:06.013336"
+    "checked_at": "2026-12-17T21:52:15.960187"
   },
   {
-    "claim": "[DEBUNKED] Gmail ab Jänner 2027 – deine Adresse bleibt erreichbar",
-    "source_url": "https://www.mimikama.org/gmail-jaenner-2027-mailabruf/?pk_campaign=feed&#038;pk_kwd=gmail-jaenner-2027-mailabruf",
+    "claim": "Gib keine Bankdaten bekannt und bestätige keine Zahlung",
+    "source_url": "https://www.mimikama.org/falscher-wko-anruf-zahlung-reserviert-taste-1/?pk_campaign=feed&#038;pk_kwd=falscher-wko-anruf-zahlung-reserviert-taste-1",
     "source_domain": "www.mimikama.org",
-    "article_title": "Gmail ab Jänner 2027 – deine Adresse bleibt erreichbar",
-    "risk_score": 0.9,
-    "risk_category": "HIGH",
-    "has_factcheck": true,
-    "factcheck_rating": "FALSE - Debunked by fact-checkers",
-    "factcheck_source": "www.mimikama.org",
-    "source_type": "factcheck",
-    "checked_at": "2026-12-17T12:33:08.783925"
-  },
-  {
-    "claim": "[DEBUNKED] Mimikama 2026: Fünf Menschen, ein Jahr",
-    "source_url": "https://www.mimikama.org/jahresrueckblick-2026-team/?pk_campaign=feed&#038;pk_kwd=jahresrueckblick-2026-team",
-    "source_domain": "www.mimikama.org",
-    "article_title": "Mimikama 2026: Fünf Menschen, ein Jahr",
-    "risk_score": 0.9,
-    "risk_category": "HIGH",
-    "has_factcheck": true,
-    "factcheck_rating": "FALSE - Debunked by fact-checkers",
-    "factcheck_source": "www.mimikama.org",
-    "source_type": "factcheck",
-    "checked_at": "2026-12-17T12:33:11.523732"
-  },
-  {
-    "claim": "Bleibt die Finanzierung für den laufenden Betrieb aus, könnten laut Landesarbeitsgemeinschaft der Frauenhäuser bereits ab 1",
-    "source_url": "https://www.mimikama.org/frauenhaeuser-sachsen-anhalt-schliessung-haushaltssperre/?pk_campaign=feed&#038;pk_kwd=frauenhaeuser-sachsen-anhalt-schliessung-haushaltssperre",
-    "source_domain": "www.mimikama.org",
-    "article_title": "AfD in Sachsen-Anhalt – droht 19 Frauenhäusern das Aus?",
-    "risk_score": 0,
-    "risk_category": "LOW",
-    "has_factcheck": false,
-    "factcheck_rating": null,
-    "factcheck_source": null,
-    "source_type": "factcheck",
-    "checked_at": "2026-12-17T12:33:14.428920"
-  },
-  {
-    "claim": "Auch das Frauen- und Kinderhaus Salzwedel warnte laut MDR, ohne schriftliche Ausnahme von der Haushaltssperre müssten zum Jahreswechsel alle 19 Häuser schließen",
-    "source_url": "https://www.mimikama.org/frauenhaeuser-sachsen-anhalt-schliessung-haushaltssperre/?pk_campaign=feed&#038;pk_kwd=frauenhaeuser-sachsen-anhalt-schliessung-haushaltssperre",
-    "source_domain": "www.mimikama.org",
-    "article_title": "AfD in Sachsen-Anhalt – droht 19 Frauenhäusern das Aus?",
+    "article_title": "Falscher WKO-Anruf – nicht die 1 drücken",
     "risk_score": 0.1,
     "risk_category": "LOW",
     "has_factcheck": false,
     "factcheck_rating": null,
     "factcheck_source": null,
     "source_type": "factcheck",
-    "checked_at": "2026-12-17T12:33:14.499086"
+    "checked_at": "2026-12-17T21:52:16.031699"
   },
   {
-    "claim": "Wie viele Häuser tatsächlich schließen müssen, falls das Land keine rechtzeitige Zusage erteilt, ist offen",
-    "source_url": "https://www.mimikama.org/frauenhaeuser-sachsen-anhalt-schliessung-haushaltssperre/?pk_campaign=feed&#038;pk_kwd=frauenhaeuser-sachsen-anhalt-schliessung-haushaltssperre",
+    "claim": "Nach Angaben des Polizeipräsidiums Rostock begann der Kontakt im Mai 2026 über ein soziales Netzwerk",
+    "source_url": "https://www.mimikama.org/liebesbetrug-spitalsrechnungen-rostock/?pk_campaign=feed&#038;pk_kwd=liebesbetrug-spitalsrechnungen-rostock",
     "source_domain": "www.mimikama.org",
-    "article_title": "AfD in Sachsen-Anhalt – droht 19 Frauenhäusern das Aus?",
+    "article_title": "Liebesbetrug: 190.000 Euro mit Spitalsrechnungen",
+    "risk_score": 0,
+    "risk_category": "LOW",
+    "has_factcheck": false,
+    "factcheck_rating": null,
+    "factcheck_source": null,
+    "source_type": "factcheck",
+    "checked_at": "2026-12-17T21:52:16.811223"
+  },
+  {
+    "claim": "Wer eine solche Rechnung prüfen will, sollte die Telefonnummer des Spitals auf dessen offizieller Website selbst heraussuchen",
+    "source_url": "https://www.mimikama.org/liebesbetrug-spitalsrechnungen-rostock/?pk_campaign=feed&#038;pk_kwd=liebesbetrug-spitalsrechnungen-rostock",
+    "source_domain": "www.mimikama.org",
+    "article_title": "Liebesbetrug: 190.000 Euro mit Spitalsrechnungen",
+    "risk_score": 0,
+    "risk_category": "LOW",
+    "has_factcheck": false,
+    "factcheck_rating": null,
+    "factcheck_source": null,
+    "source_type": "factcheck",
+    "checked_at": "2026-12-17T21:52:16.881379"
+  },
+  {
+    "claim": "Dokumente, die genau zu einer dramatischen Erzählung passen, sind deshalb keine unabhängige Bestätigung",
+    "source_url": "https://www.mimikama.org/liebesbetrug-spitalsrechnungen-rostock/?pk_campaign=feed&#038;pk_kwd=liebesbetrug-spitalsrechnungen-rostock",
+    "source_domain": "www.mimikama.org",
+    "article_title": "Liebesbetrug: 190.000 Euro mit Spitalsrechnungen",
     "risk_score": 0.1,
     "risk_category": "LOW",
     "has_factcheck": false,
     "factcheck_rating": null,
     "factcheck_source": null,
     "source_type": "factcheck",
-    "checked_at": "2026-12-17T12:33:14.544110"
+    "checked_at": "2026-12-17T21:52:16.959370"
   },
   {
-    "claim": "[DEBUNKED] Falsches „Registeramt“ verspricht 187.450 Euro",
-    "source_url": "https://www.mimikama.org/falsche-behoerdenmail-registeramt-187450-euro/?pk_campaign=feed&#038;pk_kwd=falsche-behoerdenmail-registeramt-187450-euro",
+    "claim": "[DEBUNKED] Windkraft in Deutschland – warum Trumps Aussage irreführt",
+    "source_url": "https://www.mimikama.org/trump-g20-windkraft-deutschland-kohle-gas/?pk_campaign=feed&#038;pk_kwd=trump-g20-windkraft-deutschland-kohle-gas",
     "source_domain": "www.mimikama.org",
-    "article_title": "Falsches „Registeramt“ verspricht 187.450 Euro",
+    "article_title": "Windkraft in Deutschland – warum Trumps Aussage irreführt",
     "risk_score": 0.9,
     "risk_category": "HIGH",
     "has_factcheck": true,
     "factcheck_rating": "FALSE - Debunked by fact-checkers",
     "factcheck_source": "www.mimikama.org",
     "source_type": "factcheck",
-    "checked_at": "2026-12-17T12:33:17.375871"
+    "checked_at": "2026-12-17T21:52:17.238976"
   },
   {
-    "claim": "[DEBUNKED] WhatsApp-Betrug nach Gutscheinkauf und Reservierung",
-    "source_url": "https://www.mimikama.org/whatsapp-betrug-gutscheinkauf-tischreservierung/?pk_campaign=feed&#038;pk_kwd=whatsapp-betrug-gutscheinkauf-tischreservierung",
+    "claim": "Eine gefälschte PayPal-Mail verspricht 890 Euro vom Finanzministerium",
+    "source_url": "https://www.mimikama.org/paypal-phishing-890-euro-finanzministerium/?pk_campaign=feed&#038;pk_kwd=paypal-phishing-890-euro-finanzministerium",
     "source_domain": "www.mimikama.org",
-    "article_title": "WhatsApp-Betrug nach Gutscheinkauf und Reservierung",
-    "risk_score": 0.9,
-    "risk_category": "HIGH",
-    "has_factcheck": true,
-    "factcheck_rating": "FALSE - Debunked by fact-checkers",
-    "factcheck_source": "www.mimikama.org",
-    "source_type": "factcheck",
-    "checked_at": "2026-12-17T12:33:20.098018"
-  },
-  {
-    "claim": "Nach einem Online-Fragebogen kommt eine Rechnung über 39 oder 69 Euro",
-    "source_url": "https://www.mimikama.org/vitamin-check-rechnung-gesundheitstests/?pk_campaign=feed&#038;pk_kwd=vitamin-check-rechnung-gesundheitstests",
-    "source_domain": "www.mimikama.org",
-    "article_title": "39 oder 69 Euro für einen Online-Gesundheitstest?",
+    "article_title": "PayPal-Phishing mit 890 Euro vom Finanzministerium",
     "risk_score": 0,
     "risk_category": "LOW",
     "has_factcheck": false,
     "factcheck_rating": null,
     "factcheck_source": null,
     "source_type": "factcheck",
-    "checked_at": "2026-12-17T12:33:22.971549"
+    "checked_at": "2026-12-17T21:52:18.516643"
   },
   {
-    "claim": "de Fragen zur eigenen Vitaminversorgung beantwortet, soll für die Auswertung 39 Euro zahlen",
-    "source_url": "https://www.mimikama.org/vitamin-check-rechnung-gesundheitstests/?pk_campaign=feed&#038;pk_kwd=vitamin-check-rechnung-gesundheitstests",
+    "claim": "Die angebliche Rückerstattung soll innerhalb von 72 Stunden bestätigt werden",
+    "source_url": "https://www.mimikama.org/paypal-phishing-890-euro-finanzministerium/?pk_campaign=feed&#038;pk_kwd=paypal-phishing-890-euro-finanzministerium",
     "source_domain": "www.mimikama.org",
-    "article_title": "39 oder 69 Euro für einen Online-Gesundheitstest?",
+    "article_title": "PayPal-Phishing mit 890 Euro vom Finanzministerium",
     "risk_score": 0,
     "risk_category": "LOW",
     "has_factcheck": false,
     "factcheck_rating": null,
     "factcheck_source": null,
     "source_type": "factcheck",
-    "checked_at": "2026-12-17T12:33:23.051808"
+    "checked_at": "2026-12-17T21:52:18.589062"
   },
   {
-    "claim": "Laut Watchlist Internet steht der Preis im Kleingedruckten auf der Startseite",
-    "source_url": "https://www.mimikama.org/vitamin-check-rechnung-gesundheitstests/?pk_campaign=feed&#038;pk_kwd=vitamin-check-rechnung-gesundheitstests",
+    "claim": "Dezember 2026 18:49 KURZMELDUNG · ÖSTERREICHIm Postfach liegt eine Nachricht in PayPal-Aufmachung: 890 Euro vom österreichischen Finanzministerium seien bereit, daneben der Knopf „Jetzt bestätigen“",
+    "source_url": "https://www.mimikama.org/paypal-phishing-890-euro-finanzministerium/?pk_campaign=feed&#038;pk_kwd=paypal-phishing-890-euro-finanzministerium",
     "source_domain": "www.mimikama.org",
-    "article_title": "39 oder 69 Euro für einen Online-Gesundheitstest?",
+    "article_title": "PayPal-Phishing mit 890 Euro vom Finanzministerium",
     "risk_score": 0,
     "risk_category": "LOW",
     "has_factcheck": false,
     "factcheck_rating": null,
     "factcheck_source": null,
     "source_type": "factcheck",
-    "checked_at": "2026-12-17T12:33:23.123989"
+    "checked_at": "2026-12-17T21:52:18.633939"
   },
   {
-    "claim": "[DEBUNKED] Kann ein Online-Vitamin-Check einen Mangel erkennen?",
-    "source_url": "https://www.mimikama.org/vitamin-check-online-fragebogen/?pk_campaign=feed&#038;pk_kwd=vitamin-check-online-fragebogen",
+    "claim": "TikTok soll 1,91 Milliarden Euro zahlen",
+    "source_url": "https://www.mimikama.org/tiktok-eu-strafe-endloses-scrollen/?pk_campaign=feed&#038;pk_kwd=tiktok-eu-strafe-endloses-scrollen",
     "source_domain": "www.mimikama.org",
-    "article_title": "Kann ein Online-Vitamin-Check einen Mangel erkennen?",
-    "risk_score": 0.9,
-    "risk_category": "HIGH",
-    "has_factcheck": true,
-    "factcheck_rating": "FALSE - Debunked by fact-checkers",
-    "factcheck_source": "www.mimikama.org",
-    "source_type": "factcheck",
-    "checked_at": "2026-12-17T12:33:25.770125"
-  },
-  {
-    "claim": "[DEBUNKED] Weihnachtsdeko weg? KI-Hinweise im Clip zur „Gelehrten“",
-    "source_url": "https://www.mimikama.org/muslimische-gelehrte-weihnachtsdeko-entfernen-video/?pk_campaign=feed&#038;pk_kwd=muslimische-gelehrte-weihnachtsdeko-entfernen-video",
-    "source_domain": "www.mimikama.org",
-    "article_title": "Weihnachtsdeko weg? KI-Hinweise im Clip zur „Gelehrten“",
-    "risk_score": 0.9,
-    "risk_category": "HIGH",
-    "has_factcheck": true,
-    "factcheck_rating": "FALSE - Debunked by fact-checkers",
-    "factcheck_source": "www.mimikama.org",
-    "source_type": "factcheck",
-    "checked_at": "2026-12-17T12:33:28.860531"
-  },
-  {
-    "claim": "[DEBUNKED] „Bratwurststeuer“ ab 2027 für alle Feuerwehr- und Schulfeste?",
-    "source_url": "https://www.mimikama.org/bratwurststeuer-2027-feuerwehr-schulfest-umsatzsteuer/?pk_campaign=feed&#038;pk_kwd=bratwurststeuer-2027-feuerwehr-schulfest-umsatzsteuer",
-    "source_domain": "www.mimikama.org",
-    "article_title": "„Bratwurststeuer“ ab 2027 für alle Feuerwehr- und Schulfeste?",
-    "risk_score": 0.9,
-    "risk_category": "HIGH",
-    "has_factcheck": true,
-    "factcheck_rating": "FALSE - Debunked by fact-checkers",
-    "factcheck_source": "www.mimikama.org",
-    "source_type": "factcheck",
-    "checked_at": "2026-12-17T12:33:31.594687"
-  },
-  {
-    "claim": "[DEBUNKED] G20-Rede von Trump – falsche Zitate zu Macron und Le Pen",
-    "source_url": "https://www.mimikama.org/trump-g20-macron-le-pen-falsche-zitate/?pk_campaign=feed&#038;pk_kwd=trump-g20-macron-le-pen-falsche-zitate",
-    "source_domain": "www.mimikama.org",
-    "article_title": "G20-Rede von Trump – falsche Zitate zu Macron und Le Pen",
-    "risk_score": 0.9,
-    "risk_category": "HIGH",
-    "has_factcheck": true,
-    "factcheck_rating": "FALSE - Debunked by fact-checkers",
-    "factcheck_source": "www.mimikama.org",
-    "source_type": "factcheck",
-    "checked_at": "2026-12-17T12:33:34.244074"
-  },
-  {
-    "claim": "Agenturfotos bestätigen die geballten Fäuste Das offizielle Transkript des Landtags bestätigt die Vereidigung und die Zuständigkeiten: Büttner wurde Minister für Inneres und Heimat, Meiß für Landesentwicklung, Energie und Digitales",
-    "source_url": "https://www.mimikama.org/vereidigung-faust-buettner-meiss-faktencheck/?pk_campaign=feed&#038;pk_kwd=vereidigung-faust-buettner-meiss-faktencheck",
-    "source_domain": "www.mimikama.org",
-    "article_title": "Büttner und Meiß: „White Power“-Faust beim Amtseid?",
+    "article_title": "EU-Strafe für TikTok: Das soll sich ändern",
     "risk_score": 0,
     "risk_category": "LOW",
     "has_factcheck": false,
     "factcheck_rating": null,
     "factcheck_source": null,
     "source_type": "factcheck",
-    "checked_at": "2026-12-17T12:33:36.996113"
+    "checked_at": "2026-12-17T21:52:19.199273"
   },
   {
-    "claim": "[DEBUNKED] Siegmund: 20 Prozent des 100-Tage-Programms umgesetzt?",
-    "source_url": "https://www.mimikama.org/siegmund-20-prozent-100-tage-programm-faktencheck/?pk_campaign=feed&#038;pk_kwd=siegmund-20-prozent-100-tage-programm-faktencheck",
+    "claim": "Dezember 2026 verhängte die EU-Kommission deshalb eine Geldbuße von 1,91 Milliarden Euro und setzte TikTok eine Frist bis Ende Mai 2027",
+    "source_url": "https://www.mimikama.org/tiktok-eu-strafe-endloses-scrollen/?pk_campaign=feed&#038;pk_kwd=tiktok-eu-strafe-endloses-scrollen",
     "source_domain": "www.mimikama.org",
-    "article_title": "Siegmund: 20 Prozent des 100-Tage-Programms umgesetzt?",
-    "risk_score": 0.9,
-    "risk_category": "HIGH",
-    "has_factcheck": true,
-    "factcheck_rating": "FALSE - Debunked by fact-checkers",
-    "factcheck_source": "www.mimikama.org",
-    "source_type": "factcheck",
-    "checked_at": "2026-12-17T12:33:39.592540"
-  },
-  {
-    "claim": "5 Mittel für parteipolitische Stiftungen will Siegmund laut dpa im neuen Haushalt auf null setzen, wie er am 15",
-    "source_url": "https://www.mimikama.org/eine-woche-afd-regierung-sachsen-anhalt/?pk_campaign=feed&#038;pk_kwd=eine-woche-afd-regierung-sachsen-anhalt",
-    "source_domain": "www.mimikama.org",
-    "article_title": "Eine Woche AfD-Regierung in Sachsen-Anhalt: Was belegt ist",
+    "article_title": "EU-Strafe für TikTok: Das soll sich ändern",
     "risk_score": 0,
     "risk_category": "LOW",
     "has_factcheck": false,
     "factcheck_rating": null,
     "factcheck_source": null,
     "source_type": "factcheck",
-    "checked_at": "2026-12-17T12:33:42.499887"
+    "checked_at": "2026-12-17T21:52:19.272272"
   },
   {
-    "claim": "7 Laut FOCUS online lag bis zum 14",
-    "source_url": "https://www.mimikama.org/eine-woche-afd-regierung-sachsen-anhalt/?pk_campaign=feed&#038;pk_kwd=eine-woche-afd-regierung-sachsen-anhalt",
+    "claim": "Dieses Zusammenspiel aus persönlicher Auswahl, automatischem Start und endlosem Nachladen kann es laut EU-Kommission erschweren, die App wieder zu schließen",
+    "source_url": "https://www.mimikama.org/tiktok-eu-strafe-endloses-scrollen/?pk_campaign=feed&#038;pk_kwd=tiktok-eu-strafe-endloses-scrollen",
     "source_domain": "www.mimikama.org",
-    "article_title": "Eine Woche AfD-Regierung in Sachsen-Anhalt: Was belegt ist",
+    "article_title": "EU-Strafe für TikTok: Das soll sich ändern",
     "risk_score": 0,
     "risk_category": "LOW",
     "has_factcheck": false,
     "factcheck_rating": null,
     "factcheck_source": null,
     "source_type": "factcheck",
-    "checked_at": "2026-12-17T12:33:42.567897"
+    "checked_at": "2026-12-17T21:52:19.345520"
   },
   {
-    "claim": "[DEBUNKED] Putin und Kaliningrad: Geheimes Telefonat gefälscht",
-    "source_url": "https://www.mimikama.org/macron-burnham-gefaelschtes-telefonat-putin-kaliningrad/?pk_campaign=feed&#038;pk_kwd=macron-burnham-gefaelschtes-telefonat-putin-kaliningrad",
+    "claim": "Dezember 2026 eine Geldstrafe von 1,91 Milliarden Euro gegen TikTok verhängt",
+    "source_url": "https://www.mimikama.org/tiktok-feed-eu-strafe-aktionsplan/?pk_campaign=feed&#038;pk_kwd=tiktok-feed-eu-strafe-aktionsplan",
     "source_domain": "www.mimikama.org",
-    "article_title": "Putin und Kaliningrad: Geheimes Telefonat gefälscht",
-    "risk_score": 0.9,
-    "risk_category": "HIGH",
-    "has_factcheck": true,
-    "factcheck_rating": "FALSE - Debunked by fact-checkers",
-    "factcheck_source": "www.mimikama.org",
-    "source_type": "factcheck",
-    "checked_at": "2026-12-17T12:33:45.406510"
-  },
-  {
-    "claim": "Laut Oversight Board blieb eines von zwei gemeldeten Videos zunächst ungeprüft",
-    "source_url": "https://www.mimikama.org/facebook-meldung-abgelehnt/?pk_campaign=feed&#038;pk_kwd=facebook-meldung-abgelehnt",
-    "source_domain": "www.mimikama.org",
-    "article_title": "Facebook-Meldung abgelehnt – was du jetzt tun kannst",
+    "article_title": "EU-Strafe gegen TikTok – wann ändert sich mein Feed?",
     "risk_score": 0,
     "risk_category": "LOW",
     "has_factcheck": false,
     "factcheck_rating": null,
     "factcheck_source": null,
     "source_type": "factcheck",
-    "checked_at": "2026-12-17T12:33:48.072272"
+    "checked_at": "2026-12-17T21:52:19.894870"
   },
   {
-    "claim": "Hinter ihm rennt ein zweiter, der ihn immer wieder anschreit und wissen will, was er da macht",
-    "source_url": "https://www.mimikama.org/facebook-meldung-abgelehnt/?pk_campaign=feed&#038;pk_kwd=facebook-meldung-abgelehnt",
+    "claim": "Für die Umstellung gibt es noch keinen öffentlich bestätigten Termin",
+    "source_url": "https://www.mimikama.org/tiktok-feed-eu-strafe-aktionsplan/?pk_campaign=feed&#038;pk_kwd=tiktok-feed-eu-strafe-aktionsplan",
     "source_domain": "www.mimikama.org",
-    "article_title": "Facebook-Meldung abgelehnt – was du jetzt tun kannst",
+    "article_title": "EU-Strafe gegen TikTok – wann ändert sich mein Feed?",
     "risk_score": 0.1,
     "risk_category": "LOW",
     "has_factcheck": false,
     "factcheck_rating": null,
     "factcheck_source": null,
     "source_type": "factcheck",
-    "checked_at": "2026-12-17T12:33:48.143969"
+    "checked_at": "2026-12-17T21:52:19.977153"
   },
   {
-    "claim": "Das Video mit dem Bus blieb laut Board zunächst ungeprüft",
-    "source_url": "https://www.mimikama.org/facebook-meldung-abgelehnt/?pk_campaign=feed&#038;pk_kwd=facebook-meldung-abgelehnt",
+    "claim": "TikTok hat laut ARD angekündigt, die Entscheidung vor Gericht anzufechten",
+    "source_url": "https://www.mimikama.org/tiktok-feed-eu-strafe-aktionsplan/?pk_campaign=feed&#038;pk_kwd=tiktok-feed-eu-strafe-aktionsplan",
     "source_domain": "www.mimikama.org",
-    "article_title": "Facebook-Meldung abgelehnt – was du jetzt tun kannst",
+    "article_title": "EU-Strafe gegen TikTok – wann ändert sich mein Feed?",
     "risk_score": 0,
     "risk_category": "LOW",
     "has_factcheck": false,
     "factcheck_rating": null,
     "factcheck_source": null,
     "source_type": "factcheck",
-    "checked_at": "2026-12-17T12:33:48.215804"
+    "checked_at": "2026-12-17T21:52:20.056079"
+  },
+  {
+    "claim": "264 Euro, während eine Rentnerin im selben Haus mit 715 Euro im Jahr auskomme",
+    "source_url": "https://www.mimikama.org/nena-brockhaus-heizkosten-amt-5264-euro/?pk_campaign=feed&#038;pk_kwd=nena-brockhaus-heizkosten-amt-5264-euro",
+    "source_domain": "www.mimikama.org",
+    "article_title": "5.264 Euro Heizkosten vom Amt – hat Brockhaus das gesagt?",
+    "risk_score": 0,
+    "risk_category": "LOW",
+    "has_factcheck": false,
+    "factcheck_rating": null,
+    "factcheck_source": null,
+    "source_type": "factcheck",
+    "checked_at": "2026-12-17T21:52:20.613894"
+  },
+  {
+    "claim": "264 Euro für Heizung und Warmwasser übernehme",
+    "source_url": "https://www.mimikama.org/nena-brockhaus-heizkosten-amt-5264-euro/?pk_campaign=feed&#038;pk_kwd=nena-brockhaus-heizkosten-amt-5264-euro",
+    "source_domain": "www.mimikama.org",
+    "article_title": "5.264 Euro Heizkosten vom Amt – hat Brockhaus das gesagt?",
+    "risk_score": 0,
+    "risk_category": "LOW",
+    "has_factcheck": false,
+    "factcheck_rating": null,
+    "factcheck_source": null,
+    "source_type": "factcheck",
+    "checked_at": "2026-12-17T21:52:20.693304"
+  },
+  {
+    "claim": "264 Euro für Heizung und Warmwasser",
+    "source_url": "https://www.mimikama.org/nena-brockhaus-heizkosten-amt-5264-euro/?pk_campaign=feed&#038;pk_kwd=nena-brockhaus-heizkosten-amt-5264-euro",
+    "source_domain": "www.mimikama.org",
+    "article_title": "5.264 Euro Heizkosten vom Amt – hat Brockhaus das gesagt?",
+    "risk_score": 0,
+    "risk_category": "LOW",
+    "has_factcheck": false,
+    "factcheck_rating": null,
+    "factcheck_source": null,
+    "source_type": "factcheck",
+    "checked_at": "2026-12-17T21:52:20.768761"
+  },
+  {
+    "claim": "[DEBUNKED] Save Europe Act – was eine Unterschrift bewirkt",
+    "source_url": "https://www.mimikama.org/save-europe-act-unterschriften-eu-kommission/?pk_campaign=feed&#038;pk_kwd=save-europe-act-unterschriften-eu-kommission",
+    "source_domain": "www.mimikama.org",
+    "article_title": "Save Europe Act – was eine Unterschrift bewirkt",
+    "risk_score": 0.9,
+    "risk_category": "HIGH",
+    "has_factcheck": true,
+    "factcheck_rating": "FALSE - Debunked by fact-checkers",
+    "factcheck_source": "www.mimikama.org",
+    "source_type": "factcheck",
+    "checked_at": "2026-12-17T21:52:21.262562"
   },
   {
     "claim": "Davon unabhängig ist es Fakt, dass der Steuerzahler, also wir alle, jedes Jahr ziemlich viel Geld hinlegt, damit Abschiebungen überhaupt zustande kommen",
@@ -725,7 +764,7 @@
     "factcheck_rating": null,
     "factcheck_source": null,
     "source_type": "factcheck",
-    "checked_at": "2026-12-17T12:33:48.823180"
+    "checked_at": "2026-12-17T21:52:22.034333"
   },
   {
     "claim": "Kostenbereich 1: Die Abschiebehaft Einig ist sich wohl jeder darin, dass Abschiebungen teuer sind",
@@ -738,7 +777,7 @@
     "factcheck_rating": null,
     "factcheck_source": null,
     "source_type": "factcheck",
-    "checked_at": "2026-12-17T12:33:48.895060"
+    "checked_at": "2026-12-17T21:52:22.106594"
   },
   {
     "claim": "Volksverpetzer ist zu 100 % von der Community finanziert – jetzt mit nächstem Gerichtsurteil Die große Enthüllung zuerst: Volksverpetzer lebt von Spenden, Crowdfunding und unserem Shop",
@@ -751,7 +790,7 @@
     "factcheck_rating": null,
     "factcheck_source": null,
     "source_type": "factcheck",
-    "checked_at": "2026-12-17T12:33:49.466731"
+    "checked_at": "2026-12-17T21:52:22.657740"
   },
   {
     "claim": "Laut Urteil hat Apoluts eigener Anwalt in der mündlichen Verhandlung auf Nachfrage ausdrücklich eingeräumt, dass wir keine direkten staatlichen Zuwendungen bekommen",
@@ -764,7 +803,7 @@
     "factcheck_rating": null,
     "factcheck_source": null,
     "source_type": "factcheck",
-    "checked_at": "2026-12-17T12:33:49.542553"
+    "checked_at": "2026-12-17T21:52:22.744278"
   },
   {
     "claim": "[DEBUNKED] Mut zur „Einseitigkeit“! Warum falsche Ausgewogenheit dem Journalismus schadet - Volksverpetzer",
@@ -777,7 +816,7 @@
     "factcheck_rating": "FALSE - Debunked by fact-checkers",
     "factcheck_source": "volksverpetzer.de",
     "source_type": "factcheck",
-    "checked_at": "2026-12-17T12:33:50.023616"
+    "checked_at": "2026-12-17T21:52:23.215663"
   },
   {
     "claim": "[DEBUNKED] Strom wird wegen Reiche teurer – so belügen dich BILD &amp; WELT über Wind &amp; Sonne! - Volksverpetzer",
@@ -790,7 +829,7 @@
     "factcheck_rating": "FALSE - Debunked by fact-checkers",
     "factcheck_source": "volksverpetzer.de",
     "source_type": "factcheck",
-    "checked_at": "2026-12-17T12:33:50.515952"
+    "checked_at": "2026-12-17T21:52:23.710790"
   },
   {
     "claim": "000 Menschen sind am Samstag laut den Veranstaltern in über 40 Städten gegen die erste AfD-Regierung auf die Straße gegangen",
@@ -803,7 +842,7 @@
     "factcheck_rating": null,
     "factcheck_source": null,
     "source_type": "factcheck",
-    "checked_at": "2026-12-17T12:33:51.087572"
+    "checked_at": "2026-12-17T21:52:24.281736"
   },
   {
     "claim": "Dezember demonstrierten laut Veranstaltern mehr als 130",
@@ -816,7 +855,7 @@
     "factcheck_rating": null,
     "factcheck_source": null,
     "source_type": "factcheck",
-    "checked_at": "2026-12-17T12:33:51.157614"
+    "checked_at": "2026-12-17T21:52:24.355349"
   },
   {
     "claim": "“ &#34;Alle zusammen gegen den Faschismus",
@@ -829,7 +868,7 @@
     "factcheck_rating": null,
     "factcheck_source": null,
     "source_type": "factcheck",
-    "checked_at": "2026-12-17T12:33:51.233980"
+    "checked_at": "2026-12-17T21:52:24.427797"
   },
   {
     "claim": "Dezember 2026 | 18 min Audio abspielen Ein Verbotsverfahren würde die AfD doch nur stärken, heißt es immer wieder, als ob das eine Selbstverständlichkeit sei",
@@ -842,7 +881,7 @@
     "factcheck_rating": null,
     "factcheck_source": null,
     "source_type": "factcheck",
-    "checked_at": "2026-12-17T12:33:51.800622"
+    "checked_at": "2026-12-17T21:52:24.999443"
   },
   {
     "claim": "Wir haben alle Belege gesammelt",
@@ -855,7 +894,7 @@
     "factcheck_rating": null,
     "factcheck_source": null,
     "source_type": "factcheck",
-    "checked_at": "2026-12-17T12:33:51.833160"
+    "checked_at": "2026-12-17T21:52:25.069876"
   },
   {
     "claim": "Was in den Schlagzeilen nicht stand: In dem Brief steht keine einzige Quelle",
@@ -868,7 +907,7 @@
     "factcheck_rating": null,
     "factcheck_source": null,
     "source_type": "factcheck",
-    "checked_at": "2026-12-17T12:33:51.903324"
+    "checked_at": "2026-12-17T21:52:25.140092"
   },
   {
     "claim": "[DEBUNKED] Wie diese AfD-Regierung neue Gründe für ein AfD-Verbot liefert - Volksverpetzer",
@@ -881,7 +920,7 @@
     "factcheck_rating": "FALSE - Debunked by fact-checkers",
     "factcheck_source": "volksverpetzer.de",
     "source_type": "factcheck",
-    "checked_at": "2026-12-17T12:33:52.390846"
+    "checked_at": "2026-12-17T21:52:25.622170"
   },
   {
     "claim": "In dem Brief steht keine einzige Quelle",
@@ -894,7 +933,7 @@
     "factcheck_rating": null,
     "factcheck_source": null,
     "source_type": "factcheck",
-    "checked_at": "2026-12-17T12:33:52.963022"
+    "checked_at": "2026-12-17T21:52:26.193836"
   },
   {
     "claim": "Renommiert sind einige von ihnen, keine Frage",
@@ -907,7 +946,7 @@
     "factcheck_rating": null,
     "factcheck_source": null,
     "source_type": "factcheck",
-    "checked_at": "2026-12-17T12:33:53.005039"
+    "checked_at": "2026-12-17T21:52:26.273699"
   },
   {
     "claim": "Nur ist es keine große Schlagzeile wert, die in alle Zeitungen gehört un",
@@ -920,7 +959,7 @@
     "factcheck_rating": null,
     "factcheck_source": null,
     "source_type": "factcheck",
-    "checked_at": "2026-12-17T12:33:53.076029"
+    "checked_at": "2026-12-17T21:52:26.343086"
   },
   {
     "claim": "000 Euro an einen späteren Terrorverdächtigen überwiesen",
@@ -933,7 +972,7 @@
     "factcheck_rating": null,
     "factcheck_source": null,
     "source_type": "factcheck",
-    "checked_at": "2026-12-17T12:33:53.627286"
+    "checked_at": "2026-12-17T21:52:26.901418"
   },
   {
     "claim": "Acht Minister, keine Ministerin Für rechtsextremes Regieren bis zum Staatsumbau braucht es neben einem radikalen Programm das passende Personal",
@@ -946,7 +985,7 @@
     "factcheck_rating": null,
     "factcheck_source": null,
     "source_type": "factcheck",
-    "checked_at": "2026-12-17T12:33:53.702332"
+    "checked_at": "2026-12-17T21:52:26.973055"
   },
   {
     "claim": "Im Januar 2024 überwies er laut Spiegel 100",
@@ -959,7 +998,46 @@
     "factcheck_rating": null,
     "factcheck_source": null,
     "source_type": "factcheck",
-    "checked_at": "2026-12-17T12:33:53.773098"
+    "checked_at": "2026-12-17T21:52:27.044329"
+  },
+  {
+    "claim": "[DEBUNKED] Epstein files: Facts behind 14 true claims | Snopes.com",
+    "source_url": "https://www.snopes.com/collections/epstein-files-trump-veto-true-rumors/",
+    "source_domain": "www.snopes.com",
+    "article_title": "Epstein files: Facts behind 14 true claims | Snopes.com",
+    "risk_score": 0.9,
+    "risk_category": "HIGH",
+    "has_factcheck": true,
+    "factcheck_rating": "FALSE - Debunked by fact-checkers",
+    "factcheck_source": "www.snopes.com",
+    "source_type": "factcheck",
+    "checked_at": "2026-12-17T21:52:27.342458"
+  },
+  {
+    "claim": "'s paint manufacturers, claims that titanium dioxide is present in more than 90% of paint products",
+    "source_url": "https://www.snopes.com/fact-check/little-debbie-christmas-tree-cakes-paint/",
+    "source_domain": "www.snopes.com",
+    "article_title": "Little Debbie Christmas Tree Cakes contain paint whitener. What does that mean? | Snopes.com",
+    "risk_score": 0,
+    "risk_category": "LOW",
+    "has_factcheck": false,
+    "factcheck_rating": null,
+    "factcheck_source": null,
+    "source_type": "factcheck",
+    "checked_at": "2026-12-17T21:52:27.507873"
+  },
+  {
+    "claim": "[DEBUNKED] Will US Marine Reserves be automatically enrolled in IDF? Don't be fooled | Snopes.com",
+    "source_url": "https://www.snopes.com/fact-check/marine-corps-reserves-idf/",
+    "source_domain": "www.snopes.com",
+    "article_title": "Will US Marine Reserves be automatically enrolled in IDF? Don't be fooled | Snopes.com",
+    "risk_score": 0.9,
+    "risk_category": "HIGH",
+    "has_factcheck": true,
+    "factcheck_rating": "FALSE - Debunked by fact-checkers",
+    "factcheck_source": "www.snopes.com",
+    "source_type": "factcheck",
+    "checked_at": "2026-12-17T21:52:27.599950"
   },
   {
     "claim": "[DEBUNKED] Did Bill Gates share blog post saying enjoy 'last' Christmas 'as you know it'? | Snopes.com",
@@ -972,7 +1050,7 @@
     "factcheck_rating": "FALSE - Debunked by fact-checkers",
     "factcheck_source": "www.snopes.com",
     "source_type": "factcheck",
-    "checked_at": "2026-12-17T12:33:53.941048"
+    "checked_at": "2026-12-17T21:52:27.780788"
   },
   {
     "claim": "[DEBUNKED] Did Trump fall asleep at 2026 G20 summit? | Snopes.com",
@@ -985,7 +1063,7 @@
     "factcheck_rating": "FALSE - Debunked by fact-checkers",
     "factcheck_source": "www.snopes.com",
     "source_type": "factcheck",
-    "checked_at": "2026-12-17T12:33:54.184199"
+    "checked_at": "2026-12-17T21:52:28.022623"
   },
   {
     "claim": "[DEBUNKED] Did El-Sayed and Whitmer announce alcohol, bacon ban for Michigan? | Snopes.com",
@@ -998,59 +1076,33 @@
     "factcheck_rating": "FALSE - Debunked by fact-checkers",
     "factcheck_source": "www.snopes.com",
     "source_type": "factcheck",
-    "checked_at": "2026-12-17T12:33:54.553920"
+    "checked_at": "2026-12-17T21:52:28.366583"
   },
   {
-    "claim": "[DEBUNKED] US Marine held Russian flag ahead of G20 summit. Is it 'unprecedented'? | Snopes.com",
-    "source_url": "https://www.snopes.com/fact-check/us-marine-russian-flag-g20-summit/",
-    "source_domain": "www.snopes.com",
-    "article_title": "US Marine held Russian flag ahead of G20 summit. Is it 'unprecedented'? | Snopes.com",
+    "claim": "[DEBUNKED] AI video of Madrid protest camp clearance wrongly linked to Spain’s election result – Full Fact",
+    "source_url": "https://fullfact.org/europe/video-madrid-camp-clearance-ai-not-post-election/",
+    "source_domain": "fullfact.org",
+    "article_title": "AI video of Madrid protest camp clearance wrongly linked to Spain’s election result – Full Fact",
     "risk_score": 0.9,
     "risk_category": "HIGH",
     "has_factcheck": true,
     "factcheck_rating": "FALSE - Debunked by fact-checkers",
-    "factcheck_source": "www.snopes.com",
+    "factcheck_source": "fullfact.org",
     "source_type": "factcheck",
-    "checked_at": "2026-12-17T12:33:54.746894"
+    "checked_at": "2026-12-17T21:52:28.816255"
   },
   {
-    "claim": "[DEBUNKED] Uncovering the facts behind 7 Todd Blanche rumors | Snopes.com",
-    "source_url": "https://www.snopes.com/collections/todd-blanche-claims-collection/",
-    "source_domain": "www.snopes.com",
-    "article_title": "Uncovering the facts behind 7 Todd Blanche rumors | Snopes.com",
+    "claim": "[DEBUNKED] No evidence Green MP said pigs in blankets are ‘not inclusive to all religious groups’ – Full Fact",
+    "source_url": "https://fullfact.org/politics/hannah-spencer-pigs-in-blankets/",
+    "source_domain": "fullfact.org",
+    "article_title": "No evidence Green MP said pigs in blankets are ‘not inclusive to all religious groups’ – Full Fact",
     "risk_score": 0.9,
     "risk_category": "HIGH",
     "has_factcheck": true,
     "factcheck_rating": "FALSE - Debunked by fact-checkers",
-    "factcheck_source": "www.snopes.com",
+    "factcheck_source": "fullfact.org",
     "source_type": "factcheck",
-    "checked_at": "2026-12-17T12:33:55.015085"
-  },
-  {
-    "claim": "[DEBUNKED] Does image show real barbed wire fence around White House? Here's the truth | Snopes.com",
-    "source_url": "https://www.snopes.com/fact-check/white-house-barbed-wire-fence/",
-    "source_domain": "www.snopes.com",
-    "article_title": "Does image show real barbed wire fence around White House? Here's the truth | Snopes.com",
-    "risk_score": 0.9,
-    "risk_category": "HIGH",
-    "has_factcheck": true,
-    "factcheck_rating": "FALSE - Debunked by fact-checkers",
-    "factcheck_source": "www.snopes.com",
-    "source_type": "factcheck",
-    "checked_at": "2026-12-17T12:33:55.096680"
-  },
-  {
-    "claim": "[DEBUNKED] Did Mike Johnson say he wouldn't swear in Congress members who don't take oath on the Bible? | Snopes.com",
-    "source_url": "https://www.snopes.com/fact-check/mike-johnson-oath-congress-bible/",
-    "source_domain": "www.snopes.com",
-    "article_title": "Did Mike Johnson say he wouldn't swear in Congress members who don't take oath on the Bible? | Snope",
-    "risk_score": 0.9,
-    "risk_category": "HIGH",
-    "has_factcheck": true,
-    "factcheck_rating": "FALSE - Debunked by fact-checkers",
-    "factcheck_source": "www.snopes.com",
-    "source_type": "factcheck",
-    "checked_at": "2026-12-17T12:33:55.171484"
+    "checked_at": "2026-12-17T21:52:29.203857"
   },
   {
     "claim": "[DEBUNKED] Misleading Facebook posts about state pension ‘robbery’ spread online again – Full Fact",
@@ -1063,7 +1115,7 @@
     "factcheck_rating": "FALSE - Debunked by fact-checkers",
     "factcheck_source": "fullfact.org",
     "source_type": "factcheck",
-    "checked_at": "2026-12-17T12:33:55.572985"
+    "checked_at": "2026-12-17T21:52:29.573217"
   },
   {
     "claim": "[DEBUNKED] Deepfake video of Andy Burnham supposedly saying spare rooms should be used for migrants circulates online – Full Fact",
@@ -1076,7 +1128,7 @@
     "factcheck_rating": "FALSE - Debunked by fact-checkers",
     "factcheck_source": "fullfact.org",
     "source_type": "factcheck",
-    "checked_at": "2026-12-17T12:33:56.108785"
+    "checked_at": "2026-12-17T21:52:30.061225"
   },
   {
     "claim": "[DEBUNKED] No, Martin Lewis did not tell renters to stop paying their utility bills – Full Fact",
@@ -1089,7 +1141,7 @@
     "factcheck_rating": "FALSE - Debunked by fact-checkers",
     "factcheck_source": "fullfact.org",
     "source_type": "factcheck",
-    "checked_at": "2026-12-17T12:33:56.621691"
+    "checked_at": "2026-12-17T21:52:30.435084"
   },
   {
     "claim": "[DEBUNKED] False claims Anne Frank’s diary was written in ballpoint pen as a ‘postwar fabrication’ shared again – Full Fact",
@@ -1102,7 +1154,7 @@
     "factcheck_rating": "FALSE - Debunked by fact-checkers",
     "factcheck_source": "fullfact.org",
     "source_type": "factcheck",
-    "checked_at": "2026-12-17T12:33:57.207568"
+    "checked_at": "2026-12-17T21:52:30.810368"
   },
   {
     "claim": "[DEBUNKED] Fake image of a baby Zohran Mamdani alongside Jeffrey Epstein reappears online – Full Fact",
@@ -1115,20 +1167,7 @@
     "factcheck_rating": "FALSE - Debunked by fact-checkers",
     "factcheck_source": "fullfact.org",
     "source_type": "factcheck",
-    "checked_at": "2026-12-17T12:33:59.088211"
-  },
-  {
-    "claim": "[DEBUNKED] Full Fact’s Year of AI – Full Fact",
-    "source_url": "https://fullfact.org/technology/fact-checking-with-ai/",
-    "source_domain": "fullfact.org",
-    "article_title": "Full Fact’s Year of AI – Full Fact",
-    "risk_score": 0.9,
-    "risk_category": "HIGH",
-    "has_factcheck": true,
-    "factcheck_rating": "FALSE - Debunked by fact-checkers",
-    "factcheck_source": "fullfact.org",
-    "source_type": "factcheck",
-    "checked_at": "2026-12-17T12:33:59.995590"
+    "checked_at": "2026-12-17T21:52:32.462883"
   },
   {
     "claim": "[DEBUNKED] Trump&#039;s False, Unsupported Claims About Interest Rates - FactCheck.org",
@@ -1141,7 +1180,7 @@
     "factcheck_rating": "FALSE - Debunked by fact-checkers",
     "factcheck_source": "www.factcheck.org",
     "source_type": "factcheck",
-    "checked_at": "2026-12-17T12:34:00.333329"
+    "checked_at": "2026-12-17T21:52:33.310306"
   },
   {
     "claim": "The Affordable Care Act allowed states to expand Medicaid coverage to all working-age adults earning up to 138% of the federal poverty level — currently around $22,025 for an individual or $45,540 for a family of four",
@@ -1154,7 +1193,7 @@
     "factcheck_rating": null,
     "factcheck_source": null,
     "source_type": "factcheck",
-    "checked_at": "2026-12-17T12:34:00.481172"
+    "checked_at": "2026-12-17T21:52:34.647658"
   },
   {
     "claim": "[DEBUNKED] Trump Offers No Evidence to Support His Claims of &#039;Fake&#039; GDP Figures - FactCheck.org",
@@ -1167,7 +1206,7 @@
     "factcheck_rating": "FALSE - Debunked by fact-checkers",
     "factcheck_source": "www.factcheck.org",
     "source_type": "factcheck",
-    "checked_at": "2026-12-17T12:34:00.534672"
+    "checked_at": "2026-12-17T21:52:35.236094"
   },
   {
     "claim": "[DEBUNKED] Trump Incorrectly Claims ‘Extreme’ Climate Science Was ‘Debunked’ - FactCheck.org",
@@ -1180,7 +1219,7 @@
     "factcheck_rating": "FALSE - Debunked by fact-checkers",
     "factcheck_source": "www.factcheck.org",
     "source_type": "factcheck",
-    "checked_at": "2026-12-17T12:34:00.681266"
+    "checked_at": "2026-12-17T21:52:35.747960"
   },
   {
     "claim": "[DEBUNKED] With Measles No Longer Eliminated, Politicians Point Fingers - FactCheck.org",
@@ -1193,7 +1232,7 @@
     "factcheck_rating": "FALSE - Debunked by fact-checkers",
     "factcheck_source": "www.factcheck.org",
     "source_type": "factcheck",
-    "checked_at": "2026-12-17T12:34:00.884978"
+    "checked_at": "2026-12-17T21:52:36.215857"
   },
   {
     "claim": "[DEBUNKED] Trump Officials Overstate Role in Drug-Death Decline - FactCheck.org",
@@ -1206,7 +1245,7 @@
     "factcheck_rating": "FALSE - Debunked by fact-checkers",
     "factcheck_source": "www.factcheck.org",
     "source_type": "factcheck",
-    "checked_at": "2026-12-17T12:34:01.105068"
+    "checked_at": "2026-12-17T21:52:36.724568"
   },
   {
     "claim": "[DEBUNKED] FactChecking Trump&#039;s Auto Plants Claims - FactCheck.org",
@@ -1219,7 +1258,59 @@
     "factcheck_rating": "FALSE - Debunked by fact-checkers",
     "factcheck_source": "www.factcheck.org",
     "source_type": "factcheck",
-    "checked_at": "2026-12-17T12:34:01.635484"
+    "checked_at": "2026-12-17T21:52:37.295857"
+  },
+  {
+    "claim": "[DEBUNKED] Fact Check: Bill Gates Did NOT Write Blog Post Titled 'Our Last Christmas Before Everything Changes' -- Foundation  | Lead Stories",
+    "source_url": "https://leadstories.com/hoax-alert/2026/12/fact-check-bill-gates-did-not-write-a-blog-post-entitled-our-last-christmas-before-everything-changes.html",
+    "source_domain": "leadstories.com",
+    "article_title": "Fact Check: Bill Gates Did NOT Write Blog Post Titled 'Our Last Christmas Before Everything Changes'",
+    "risk_score": 0.9,
+    "risk_category": "HIGH",
+    "has_factcheck": true,
+    "factcheck_rating": "FALSE - Debunked by fact-checkers",
+    "factcheck_source": "leadstories.com",
+    "source_type": "factcheck",
+    "checked_at": "2026-12-17T21:52:37.455977"
+  },
+  {
+    "claim": "[DEBUNKED] Fact Check: Michelle Obama Was NOT 'Ordered To Repay' $1.2 Million Grant For White House Vegetable Garden -- It Is Satire | Lead Stories",
+    "source_url": "https://leadstories.com/hoax-alert/2026/12/fact-check-michelle-obama-was-not-ordered-to-repay-grant-for-maintaining-white-house-vegetable-garden.html",
+    "source_domain": "leadstories.com",
+    "article_title": "Fact Check: Michelle Obama Was NOT 'Ordered To Repay' $1.2 Million Grant For White House Vegetable G",
+    "risk_score": 0.9,
+    "risk_category": "HIGH",
+    "has_factcheck": true,
+    "factcheck_rating": "FALSE - Debunked by fact-checkers",
+    "factcheck_source": "leadstories.com",
+    "source_type": "factcheck",
+    "checked_at": "2026-12-17T21:52:37.595264"
+  },
+  {
+    "claim": "[DEBUNKED] Fact Check: Son Of U.K. PM Andy Burnham NOT Arrested For Possessing 'Indecent Images Of Children' | Lead Stories",
+    "source_url": "https://leadstories.com/hoax-alert/2026/12/fact-check-son-of-uk-pm-andy-burnham-not-arrested-for-possessing-indecent-images-of-children.html",
+    "source_domain": "leadstories.com",
+    "article_title": "Fact Check: Son Of U.K. PM Andy Burnham NOT Arrested For Possessing 'Indecent Images Of Children' | ",
+    "risk_score": 0.9,
+    "risk_category": "HIGH",
+    "has_factcheck": true,
+    "factcheck_rating": "FALSE - Debunked by fact-checkers",
+    "factcheck_source": "leadstories.com",
+    "source_type": "factcheck",
+    "checked_at": "2026-12-17T21:52:37.724291"
+  },
+  {
+    "claim": "[DEBUNKED] Fact Check: University Of Pennsylvania Did NOT Say Jill Biden Never Got Enough Credits For Ph.D. And Never Submitted Thesis | Lead Stories",
+    "source_url": "https://leadstories.com/hoax-alert/2026/12/fact-check-university-of-pennsylvania-did-not-say-jill-biden-never-got-enough-credits-for-phd.html",
+    "source_domain": "leadstories.com",
+    "article_title": "Fact Check: University Of Pennsylvania Did NOT Say Jill Biden Never Got Enough Credits For Ph.D. And",
+    "risk_score": 0.9,
+    "risk_category": "HIGH",
+    "has_factcheck": true,
+    "factcheck_rating": "FALSE - Debunked by fact-checkers",
+    "factcheck_source": "leadstories.com",
+    "source_type": "factcheck",
+    "checked_at": "2026-12-17T21:52:37.836732"
   },
   {
     "claim": "[DEBUNKED] Fact Check: FAKE Clip in Video Shows Trump Feeding Xi at G20 Summit -- No Evidence It Happened | Lead Stories",
@@ -1232,7 +1323,7 @@
     "factcheck_rating": "FALSE - Debunked by fact-checkers",
     "factcheck_source": "leadstories.com",
     "source_type": "factcheck",
-    "checked_at": "2026-12-17T12:34:01.786848"
+    "checked_at": "2026-12-17T21:52:37.999191"
   },
   {
     "claim": "[DEBUNKED] Fact Check: Real Bodycam Footage Does NOT Show Deputy Shooting Florida Woman in Underwear -- Fake Addition Is AI-Generated | Lead Stories",
@@ -1245,7 +1336,7 @@
     "factcheck_rating": "FALSE - Debunked by fact-checkers",
     "factcheck_source": "leadstories.com",
     "source_type": "factcheck",
-    "checked_at": "2026-12-17T12:34:01.915472"
+    "checked_at": "2026-12-17T21:52:38.144302"
   },
   {
     "claim": "[DEBUNKED] Fact Check: Variety DID Write John Leguizamo Says He Threw Real Puppies Off Cliff In 'The Odyssey' -- Actor Later Said He Was Joking | Lead Stories",
@@ -1258,7 +1349,7 @@
     "factcheck_rating": "FALSE - Debunked by fact-checkers",
     "factcheck_source": "leadstories.com",
     "source_type": "factcheck",
-    "checked_at": "2026-12-17T12:34:02.042076"
+    "checked_at": "2026-12-17T21:52:38.253895"
   },
   {
     "claim": "[DEBUNKED] Fact Check: NO Evidence Milwaukee Mosque Shooter Was A Member Of Turning Point USA | Lead Stories",
@@ -1271,7 +1362,7 @@
     "factcheck_rating": "FALSE - Debunked by fact-checkers",
     "factcheck_source": "leadstories.com",
     "source_type": "factcheck",
-    "checked_at": "2026-12-17T12:34:02.163064"
+    "checked_at": "2026-12-17T21:52:38.383474"
   },
   {
     "claim": "[DEBUNKED] Fact Check: Page Six Did NOT Report Zelensky Bought Harvey Weinstein's Old Townhouse For $37 Million -- Impostor Website | Lead Stories",
@@ -1284,7 +1375,7 @@
     "factcheck_rating": "FALSE - Debunked by fact-checkers",
     "factcheck_source": "leadstories.com",
     "source_type": "factcheck",
-    "checked_at": "2026-12-17T12:34:02.278781"
+    "checked_at": "2026-12-17T21:52:38.540851"
   },
   {
     "claim": "[DEBUNKED] Fact Check: NO Evidence Viral Graphic Shows Real Survey Of 10,000 People On Punishment For Jacky Liang's Attackers | Lead Stories",
@@ -1297,7 +1388,7 @@
     "factcheck_rating": "FALSE - Debunked by fact-checkers",
     "factcheck_source": "leadstories.com",
     "source_type": "factcheck",
-    "checked_at": "2026-12-17T12:34:02.384752"
+    "checked_at": "2026-12-17T21:52:38.666455"
   },
   {
     "claim": "[DEBUNKED] Fact Check: Ursula Von Der Leyen Did NOT Publish Axis Propaganda Poster Tagging Japanese And Italian Prime Ministers | Lead Stories",
@@ -1310,7 +1401,7 @@
     "factcheck_rating": "FALSE - Debunked by fact-checkers",
     "factcheck_source": "leadstories.com",
     "source_type": "factcheck",
-    "checked_at": "2026-12-17T12:34:02.500959"
+    "checked_at": "2026-12-17T21:52:38.794207"
   },
   {
     "claim": "[DEBUNKED] Fact Check: Bette Midler Did NOT Say She Can No Longer Afford To Live In Manhattan After Mamdani's 2027 Tax Bill | Lead Stories",
@@ -1323,7 +1414,7 @@
     "factcheck_rating": "FALSE - Debunked by fact-checkers",
     "factcheck_source": "leadstories.com",
     "source_type": "factcheck",
-    "checked_at": "2026-12-17T12:34:02.622512"
+    "checked_at": "2026-12-17T21:52:38.916794"
   },
   {
     "claim": "[DEBUNKED] Fact Check: FAKE Image of White House Surrounded by Security Fence in December 2026 Is AI-Generated | Lead Stories",
@@ -1336,7 +1427,7 @@
     "factcheck_rating": "FALSE - Debunked by fact-checkers",
     "factcheck_source": "leadstories.com",
     "source_type": "factcheck",
-    "checked_at": "2026-12-17T12:34:02.737631"
+    "checked_at": "2026-12-17T21:52:39.031865"
   },
   {
     "claim": "[DEBUNKED] Fact Check: FAKE Video of Trump Blasting Macron in G20 Speech, Saying He Has 'Zero Respect' for Him, Is Altered -- He Did NOT Name Names | Lead Stories",
@@ -1349,7 +1440,7 @@
     "factcheck_rating": "FALSE - Debunked by fact-checkers",
     "factcheck_source": "leadstories.com",
     "source_type": "factcheck",
-    "checked_at": "2026-12-17T12:34:02.859990"
+    "checked_at": "2026-12-17T21:52:39.175965"
   },
   {
     "claim": "[DEBUNKED] Fact Check: Video Does NOT Show Trump Calling Milwaukee Islamic Center Shooter A 'Coward' -- Clip Is From 2019 ISIS Leader Speech | Lead Stories",
@@ -1362,59 +1453,7 @@
     "factcheck_rating": "FALSE - Debunked by fact-checkers",
     "factcheck_source": "leadstories.com",
     "source_type": "factcheck",
-    "checked_at": "2026-12-17T12:34:02.978090"
-  },
-  {
-    "claim": "[DEBUNKED] Fact Check: Gov. Whitmer, Sen.-Elect El-Sayed Did NOT Announce Ban On Alcohol And Bacon During Islamic Holy Months -- Post Calls Policy 'Fictional' | Lead Stories",
-    "source_url": "https://leadstories.com/hoax-alert/2026/12/fact-check-gov-whitmer-senator-elect-el-sayed-did-not-announce-ban-on-alcohol-and-bacon-in-michigan-during-islamic-holy-months.html",
-    "source_domain": "leadstories.com",
-    "article_title": "Fact Check: Gov. Whitmer, Sen.-Elect El-Sayed Did NOT Announce Ban On Alcohol And Bacon During Islam",
-    "risk_score": 0.9,
-    "risk_category": "HIGH",
-    "has_factcheck": true,
-    "factcheck_rating": "FALSE - Debunked by fact-checkers",
-    "factcheck_source": "leadstories.com",
-    "source_type": "factcheck",
-    "checked_at": "2026-12-17T12:34:03.104966"
-  },
-  {
-    "claim": "[DEBUNKED] Fact Check: Video Does NOT Show Real 'Muslim Scholar' Calling For Christmas Decorations To Be Removed -- Woman Is AI-Generated | Lead Stories",
-    "source_url": "https://leadstories.com/hoax-alert/2026/12/fact-check-muslim-scholar-did-not-call-for-christmas-decorations-to-be-taken-down.html",
-    "source_domain": "leadstories.com",
-    "article_title": "Fact Check: Video Does NOT Show Real 'Muslim Scholar' Calling For Christmas Decorations To Be Remove",
-    "risk_score": 0.9,
-    "risk_category": "HIGH",
-    "has_factcheck": true,
-    "factcheck_rating": "FALSE - Debunked by fact-checkers",
-    "factcheck_source": "leadstories.com",
-    "source_type": "factcheck",
-    "checked_at": "2026-12-17T12:34:03.243356"
-  },
-  {
-    "claim": "[DEBUNKED] Fact Check: FAKE Report Claims Elizabeth Warren Used An Autopen And The FBI Is Investigating Her For Felonies -- Started As Parody | Lead Stories",
-    "source_url": "https://leadstories.com/hoax-alert/2026/12/fact-check-fake-report-claims-elizabeth-warren-used-an-autopen-and-the-fbi-is-investigating-her-for-felonies-started-as-parody.html",
-    "source_domain": "leadstories.com",
-    "article_title": "Fact Check: FAKE Report Claims Elizabeth Warren Used An Autopen And The FBI Is Investigating Her For",
-    "risk_score": 0.9,
-    "risk_category": "HIGH",
-    "has_factcheck": true,
-    "factcheck_rating": "FALSE - Debunked by fact-checkers",
-    "factcheck_source": "leadstories.com",
-    "source_type": "factcheck",
-    "checked_at": "2026-12-17T12:34:03.387912"
-  },
-  {
-    "claim": "[DEBUNKED] Fact Check: House Speaker Mike Johnson Did NOT Send Letter To 14 Incoming Democrats Saying They Can Only Swear The Oath On The Bible | Lead Stories",
-    "source_url": "https://leadstories.com/hoax-alert/2026/12/fact-check-speaker-mike-johnson-did-not-send-letter-14-incoming-democrats-saying-they-can-only-swear-oath-on-bible.html",
-    "source_domain": "leadstories.com",
-    "article_title": "Fact Check: House Speaker Mike Johnson Did NOT Send Letter To 14 Incoming Democrats Saying They Can ",
-    "risk_score": 0.9,
-    "risk_category": "HIGH",
-    "has_factcheck": true,
-    "factcheck_rating": "FALSE - Debunked by fact-checkers",
-    "factcheck_source": "leadstories.com",
-    "source_type": "factcheck",
-    "checked_at": "2026-12-17T12:34:03.552830"
+    "checked_at": "2026-12-17T21:52:39.314189"
   },
   {
     "claim": "[DEBUNKED] The number of journalists jailed worldwide remains near a record high - Poynter",
@@ -1427,7 +1466,7 @@
     "factcheck_rating": "FALSE - Debunked by fact-checkers",
     "factcheck_source": "www.poynter.org",
     "source_type": "factcheck",
-    "checked_at": "2026-12-17T12:34:03.659110"
+    "checked_at": "2026-12-17T21:52:39.423542"
   },
   {
     "claim": "[DEBUNKED] Trump sued the BBC. Now he could face questions under oath about Jan. 6. - Poynter",
@@ -1440,7 +1479,7 @@
     "factcheck_rating": "FALSE - Debunked by fact-checkers",
     "factcheck_source": "www.poynter.org",
     "source_type": "factcheck",
-    "checked_at": "2026-12-17T12:34:04.012384"
+    "checked_at": "2026-12-17T21:52:39.769399"
   },
   {
     "claim": "About 70% of my columns explained journalism practices and news consumer trends",
@@ -1453,7 +1492,7 @@
     "factcheck_rating": null,
     "factcheck_source": null,
     "source_type": "factcheck",
-    "checked_at": "2026-12-17T12:34:04.350758"
+    "checked_at": "2026-12-17T21:52:40.083372"
   },
   {
     "claim": "The remaining 30% held local news outlets accountable for journalism ethics issues",
@@ -1466,7 +1505,7 @@
     "factcheck_rating": null,
     "factcheck_source": null,
     "source_type": "factcheck",
-    "checked_at": "2026-12-17T12:34:04.423836"
+    "checked_at": "2026-12-17T21:52:40.116494"
   },
   {
     "claim": "[DEBUNKED] PolitiFact’s readers chose Trump’s Iran war falsehoods as the 2026 Lie of the Year - Poynter",
@@ -1479,7 +1518,7 @@
     "factcheck_rating": "FALSE - Debunked by fact-checkers",
     "factcheck_source": "www.poynter.org",
     "source_type": "factcheck",
-    "checked_at": "2026-12-17T12:34:04.800288"
+    "checked_at": "2026-12-17T21:52:40.493577"
   },
   {
     "claim": "[DEBUNKED] The story behind PolitiFact’s 2026 Lie of the Year - Poynter",
@@ -1492,331 +1531,227 @@
     "factcheck_rating": "FALSE - Debunked by fact-checkers",
     "factcheck_source": "www.poynter.org",
     "source_type": "factcheck",
-    "checked_at": "2026-12-17T12:34:04.939329"
-  },
-  {
-    "claim": "Andere Nutzungen verletzen das Urheberrecht Im Wert von rund 100 Millionen Euro Helsing will 6000 Kampfdrohnen an die Ukraine liefern Die ukrainische Nationalgarde soll nach SPIEGEL-Informationen Tausende HX-2-Kampfdrohnen erhalten",
-    "source_url": "https://www.spiegel.de/wirtschaft/unternehmen/helsing-will-6000-kampfdrohnen-an-die-ukraine-liefern-a-0d2b17e9-f39a-451b-b69a-3bdfb954f29e#ref=rss",
-    "source_domain": "www.spiegel.de",
-    "article_title": "Helsing will 6000 Kampfdrohnen an die Ukraine liefern - DER SPIEGEL",
-    "risk_score": 0,
-    "risk_category": "LOW",
-    "has_factcheck": false,
-    "factcheck_rating": null,
-    "factcheck_source": null,
-    "source_type": "mainstream",
-    "checked_at": "2026-12-17T12:34:13.803619"
-  },
-  {
-    "claim": "Der entsprechende rund 100 Millionen Euro schweren Auftrag an das deutsche Rüstungsunternehmen Helsing soll über das Ukraine-Budget der Bundesregierung finanziert werden",
-    "source_url": "https://www.spiegel.de/wirtschaft/unternehmen/helsing-will-6000-kampfdrohnen-an-die-ukraine-liefern-a-0d2b17e9-f39a-451b-b69a-3bdfb954f29e#ref=rss",
-    "source_domain": "www.spiegel.de",
-    "article_title": "Helsing will 6000 Kampfdrohnen an die Ukraine liefern - DER SPIEGEL",
-    "risk_score": 0,
-    "risk_category": "LOW",
-    "has_factcheck": false,
-    "factcheck_rating": null,
-    "factcheck_source": null,
-    "source_type": "mainstream",
-    "checked_at": "2026-12-17T12:34:13.873886"
+    "checked_at": "2026-12-17T21:52:40.629867"
   },
   {
     "claim": "de Wöchentlich den SPIEGEL als E-Paper lesen Laufzeit 12 Wochen, über 50 % sparen Für 2,99 € pro Woche testen Sie haben bereits ein Digital-Abo",
-    "source_url": "https://www.spiegel.de/wissenschaft/afd-in-sachsen-anhalt-wie-die-neue-regierung-umwelt-und-klimaschutz-angreift-a-6fada590-c4f0-46a8-9a62-68abc6b73b3d#ref=rss",
+    "source_url": "https://www.spiegel.de/ausland/donald-trump-hat-sich-selbst-blamiert-und-nun-hat-er-gleich-drei-probleme-a-16b7907f-0369-408f-afba-108e5facf049#ref=rss",
     "source_domain": "www.spiegel.de",
-    "article_title": "AfD in Sachsen-Anhalt: Wie die neue Regierung Umwelt- und Klimaschutz angreift - DER SPIEGEL",
+    "article_title": "Donald Trump hat sich selbst blamiert – und nun hat er gleich drei Probleme - DER SPIEGEL",
     "risk_score": 0,
     "risk_category": "LOW",
     "has_factcheck": false,
     "factcheck_rating": null,
     "factcheck_source": null,
     "source_type": "mainstream",
-    "checked_at": "2026-12-17T12:34:14.633794"
+    "checked_at": "2026-12-17T21:52:51.203551"
   },
   {
-    "claim": "de Wöchentlich den SPIEGEL als E-Paper lesen Laufzeit 12 Wochen, über 50 % sparen Für 2,99 € pro Woche testen Sie haben bereits ein Digital-Abo",
-    "source_url": "https://www.spiegel.de/panorama/sachsen-anhalt-nach-siegmund-wahl-in-dieser-dorfkneipe-sitzen-afd-waehler-und-ihre-kritiker-am-selben-tresen-a-fb816ad1-099a-400d-ae37-ec1236b8dd3e#ref=rss",
+    "claim": "»Ich habe immer ein bisschen Angst, dass es auf meine Stimmung schlägt, dass ich selber zu sensibel bin, darüber zu reden und dann wieder schlecht davon draufkomme, weil ich davon durchtraumatisiert bin",
+    "source_url": "https://www.spiegel.de/panorama/leute/torsten-straeter-ueber-krebs-deine-wuensche-werden-kleiner-wenn-du-schlimm-krebs-hast-a-d22b985c-127c-4734-9ea1-4094a2360996#ref=rss",
     "source_domain": "www.spiegel.de",
-    "article_title": "Sachsen-Anhalt nach Siegmund-Wahl: In dieser Dorfkneipe sitzen AfD-Wähler und ihre Kritiker am selbe",
-    "risk_score": 0,
-    "risk_category": "LOW",
-    "has_factcheck": false,
-    "factcheck_rating": null,
-    "factcheck_source": null,
-    "source_type": "mainstream",
-    "checked_at": "2026-12-17T12:34:15.390014"
-  },
-  {
-    "claim": "Die 223 Teilnehmerinnen und Teilnehmer ordneten nur 55 Prozent der ihnen gezeigten Spielszenen dem Geschlecht richtig zu",
-    "source_url": "https://www.spiegel.de/wissenschaft/mensch/frauenfussball-und-maennerfussball-aehneln-sich-beim-taktischen-spielverhalten-staerker-als-selbst-fachleute-vermuten-a-05da4f78-6d55-4253-a5ff-384da50db8d8#ref=rss",
-    "source_domain": "www.spiegel.de",
-    "article_title": "Frauenfußball und Männerfußball ähneln sich beim taktischen Spielverhalten stärker, als selbst Fachl",
-    "risk_score": 0,
-    "risk_category": "LOW",
-    "has_factcheck": false,
-    "factcheck_rating": null,
-    "factcheck_source": null,
-    "source_type": "mainstream",
-    "checked_at": "2026-12-17T12:34:16.063318"
-  },
-  {
-    "claim": "Sie lagen damit nur knapp über der Zufallsquote von 50 Prozent",
-    "source_url": "https://www.spiegel.de/wissenschaft/mensch/frauenfussball-und-maennerfussball-aehneln-sich-beim-taktischen-spielverhalten-staerker-als-selbst-fachleute-vermuten-a-05da4f78-6d55-4253-a5ff-384da50db8d8#ref=rss",
-    "source_domain": "www.spiegel.de",
-    "article_title": "Frauenfußball und Männerfußball ähneln sich beim taktischen Spielverhalten stärker, als selbst Fachl",
-    "risk_score": 0,
-    "risk_category": "LOW",
-    "has_factcheck": false,
-    "factcheck_rating": null,
-    "factcheck_source": null,
-    "source_type": "mainstream",
-    "checked_at": "2026-12-17T12:34:16.134295"
-  },
-  {
-    "claim": "Personen, die sich selbst als Expertin oder Experte eingestuft hatten, kamen auch nur auf 56 Prozent",
-    "source_url": "https://www.spiegel.de/wissenschaft/mensch/frauenfussball-und-maennerfussball-aehneln-sich-beim-taktischen-spielverhalten-staerker-als-selbst-fachleute-vermuten-a-05da4f78-6d55-4253-a5ff-384da50db8d8#ref=rss",
-    "source_domain": "www.spiegel.de",
-    "article_title": "Frauenfußball und Männerfußball ähneln sich beim taktischen Spielverhalten stärker, als selbst Fachl",
-    "risk_score": 0,
-    "risk_category": "LOW",
-    "has_factcheck": false,
-    "factcheck_rating": null,
-    "factcheck_source": null,
-    "source_type": "mainstream",
-    "checked_at": "2026-12-17T12:34:16.205761"
-  },
-  {
-    "claim": "« Die Idee, dass alle AfD-Politiker Tölpel seien, die sich an der Macht ganz von allein entzaubern, greife nicht mehr",
-    "source_url": "https://www.spiegel.de/politik/trump-und-putin-holy-shit-das-war-doch-gar-nicht-vorgesehen-a-bbcb5dea-05ac-432a-81f8-a675cb17825d#ref=rss",
-    "source_domain": "www.spiegel.de",
-    "article_title": "Robert Habeck: »Trump und Putin - Holy Shit, das war doch gar nicht vorgesehen« - Podcast »MAD KINGS",
+    "article_title": "Torsten Sträter über Krebs: »Deine Wünsche werden kleiner, wenn du schlimm Krebs hast« - DER SPIEGEL",
     "risk_score": 0.1,
     "risk_category": "LOW",
     "has_factcheck": false,
     "factcheck_rating": null,
     "factcheck_source": null,
     "source_type": "mainstream",
-    "checked_at": "2026-12-17T12:34:16.882284"
+    "checked_at": "2026-12-17T21:52:51.871892"
   },
   {
-    "claim": "Ob sich die Wirtschaft aber tatsächlich erholt, hängt laut Experten vor allem von der Umsetzung staatlicher Investitionen ab",
-    "source_url": "https://www.spiegel.de/wirtschaft/unternehmen/ifo-index-unternehmer-in-deutschland-wieder-zuversichtlicher-a-7d07b083-68ba-4339-8c42-20f50f7b3350#ref=rss",
+    "claim": "Eine Chemotherapie habe gut funktioniert, die Tumore hätten sich »recht schnell verflüchtigt, zu 90 Prozent innerhalb weniger Wochen, ohne Operation«",
+    "source_url": "https://www.spiegel.de/panorama/leute/torsten-straeter-ueber-krebs-deine-wuensche-werden-kleiner-wenn-du-schlimm-krebs-hast-a-d22b985c-127c-4734-9ea1-4094a2360996#ref=rss",
     "source_domain": "www.spiegel.de",
-    "article_title": "Ifo-Index: Unternehmer in Deutschland wieder zuversichtlicher - DER SPIEGEL",
+    "article_title": "Torsten Sträter über Krebs: »Deine Wünsche werden kleiner, wenn du schlimm Krebs hast« - DER SPIEGEL",
     "risk_score": 0.1,
     "risk_category": "LOW",
     "has_factcheck": false,
     "factcheck_rating": null,
     "factcheck_source": null,
     "source_type": "mainstream",
-    "checked_at": "2026-12-17T12:34:17.552855"
-  },
-  {
-    "claim": "Besonders im Dienstleistungssektor hat sich laut Ifo das Geschäftsklima verbessert",
-    "source_url": "https://www.spiegel.de/wirtschaft/unternehmen/ifo-index-unternehmer-in-deutschland-wieder-zuversichtlicher-a-7d07b083-68ba-4339-8c42-20f50f7b3350#ref=rss",
-    "source_domain": "www.spiegel.de",
-    "article_title": "Ifo-Index: Unternehmer in Deutschland wieder zuversichtlicher - DER SPIEGEL",
-    "risk_score": 0,
-    "risk_category": "LOW",
-    "has_factcheck": false,
-    "factcheck_rating": null,
-    "factcheck_source": null,
-    "source_type": "mainstream",
-    "checked_at": "2026-12-17T12:34:17.624128"
-  },
-  {
-    "claim": "Im zu Ende gehenden vierten Quartal werde das Bruttoinlandsprodukt voraussichtlich um etwa 0,2 Prozent zulegen, sagte der Konjunkturexperte des Instituts, Klaus Wohlrabe, der Nachrichtenagent",
-    "source_url": "https://www.spiegel.de/wirtschaft/unternehmen/ifo-index-unternehmer-in-deutschland-wieder-zuversichtlicher-a-7d07b083-68ba-4339-8c42-20f50f7b3350#ref=rss",
-    "source_domain": "www.spiegel.de",
-    "article_title": "Ifo-Index: Unternehmer in Deutschland wieder zuversichtlicher - DER SPIEGEL",
-    "risk_score": 0,
-    "risk_category": "LOW",
-    "has_factcheck": false,
-    "factcheck_rating": null,
-    "factcheck_source": null,
-    "source_type": "mainstream",
-    "checked_at": "2026-12-17T12:34:17.694597"
-  },
-  {
-    "claim": "145 Mal war die Talkshow 2026 auf Sendung – so häufig wie noch nie in einem Jahr, wie aus einer Statistik des ZDF hervorgeht",
-    "source_url": "https://www.spiegel.de/kultur/tv/zdf-talkshow-markus-lanz-wer-2026-am-haeufigsten-zu-gast-war-a-20e4da22-be86-4534-966a-00bb916b6f37#ref=rss",
-    "source_domain": "www.spiegel.de",
-    "article_title": "ZDF-Talkshow »Markus Lanz«: Wer 2026 am häufigsten zu Gast war - DER SPIEGEL",
-    "risk_score": 0.1,
-    "risk_category": "LOW",
-    "has_factcheck": false,
-    "factcheck_rating": null,
-    "factcheck_source": null,
-    "source_type": "mainstream",
-    "checked_at": "2026-12-17T12:34:19.555174"
-  },
-  {
-    "claim": "Etwa anderthalb Millionen Menschen schauten bei jeder Ausgabe linear spätabends zu, mit einem jeweiligen Marktanteil von rund 14 Prozent",
-    "source_url": "https://www.spiegel.de/kultur/tv/zdf-talkshow-markus-lanz-wer-2026-am-haeufigsten-zu-gast-war-a-20e4da22-be86-4534-966a-00bb916b6f37#ref=rss",
-    "source_domain": "www.spiegel.de",
-    "article_title": "ZDF-Talkshow »Markus Lanz«: Wer 2026 am häufigsten zu Gast war - DER SPIEGEL",
-    "risk_score": 0,
-    "risk_category": "LOW",
-    "has_factcheck": false,
-    "factcheck_rating": null,
-    "factcheck_source": null,
-    "source_type": "mainstream",
-    "checked_at": "2026-12-17T12:34:19.971003"
-  },
-  {
-    "claim": "Bild vergrößern Moderator Lanz: Marktanteil von rund 14 Prozent Foto: Markus Hertrich / ZDF und Markus Hertrich Die Auswertung des ZDF zeigt, dass das nicht stimmt",
-    "source_url": "https://www.spiegel.de/kultur/tv/zdf-talkshow-markus-lanz-wer-2026-am-haeufigsten-zu-gast-war-a-20e4da22-be86-4534-966a-00bb916b6f37#ref=rss",
-    "source_domain": "www.spiegel.de",
-    "article_title": "ZDF-Talkshow »Markus Lanz«: Wer 2026 am häufigsten zu Gast war - DER SPIEGEL",
-    "risk_score": 0,
-    "risk_category": "LOW",
-    "has_factcheck": false,
-    "factcheck_rating": null,
-    "factcheck_source": null,
-    "source_type": "mainstream",
-    "checked_at": "2026-12-17T12:34:20.042660"
-  },
-  {
-    "claim": "Andere Nutzungen verletzen das Urheberrecht Suchtgefahr TikTok muss Rekordstrafe von 1,91 Milliarden Euro zahlen User können bei TikTok endlos scrollen, viele Jugendliche nutzen die App stundenlang, auch nachts",
-    "source_url": "https://www.spiegel.de/wirtschaft/tiktok-eu-kommission-verhaengt-rekordstrafe-wegen-suechtig-machenden-designs-a-fe413e6f-d2a3-4ec2-9d10-16645e7ef7eb#ref=rss",
-    "source_domain": "www.spiegel.de",
-    "article_title": "TikTok: EU-Kommission verhängt Rekordstrafe wegen süchtig machenden Designs - DER SPIEGEL",
-    "risk_score": 0,
-    "risk_category": "LOW",
-    "has_factcheck": false,
-    "factcheck_rating": null,
-    "factcheck_source": null,
-    "source_type": "mainstream",
-    "checked_at": "2026-12-17T12:34:20.729880"
-  },
-  {
-    "claim": "positiv bewerten negativ bewerten image\"> Bild vergrößern Kind mit Smartphone Foto: Annette Riedl / dpa Die EU-Kommission hat am Donnerstag eine Rekordgeldbuße von 1,91 Milliarden Euro gegen die Plattform TikTok verhängt",
-    "source_url": "https://www.spiegel.de/wirtschaft/tiktok-eu-kommission-verhaengt-rekordstrafe-wegen-suechtig-machenden-designs-a-fe413e6f-d2a3-4ec2-9d10-16645e7ef7eb#ref=rss",
-    "source_domain": "www.spiegel.de",
-    "article_title": "TikTok: EU-Kommission verhängt Rekordstrafe wegen süchtig machenden Designs - DER SPIEGEL",
-    "risk_score": 0,
-    "risk_category": "LOW",
-    "has_factcheck": false,
-    "factcheck_rating": null,
-    "factcheck_source": null,
-    "source_type": "mainstream",
-    "checked_at": "2026-12-17T12:34:20.804161"
-  },
-  {
-    "claim": "« EU-Kommissarin Henna Virkkunen Laut der EU-Kommission könnten User leicht mehr als 500 Videos pro Tag bei TikTok ansehen",
-    "source_url": "https://www.spiegel.de/wirtschaft/tiktok-eu-kommission-verhaengt-rekordstrafe-wegen-suechtig-machenden-designs-a-fe413e6f-d2a3-4ec2-9d10-16645e7ef7eb#ref=rss",
-    "source_domain": "www.spiegel.de",
-    "article_title": "TikTok: EU-Kommission verhängt Rekordstrafe wegen süchtig machenden Designs - DER SPIEGEL",
-    "risk_score": 0,
-    "risk_category": "LOW",
-    "has_factcheck": false,
-    "factcheck_rating": null,
-    "factcheck_source": null,
-    "source_type": "mainstream",
-    "checked_at": "2026-12-17T12:34:20.874094"
-  },
-  {
-    "claim": "Laut ihrer Studie leben andere Musiker gefährlicher",
-    "source_url": "https://www.spiegel.de/wissenschaft/medizin/spinal-tap-phaenomen-forscher-widerlegen-fluch-auf-heavy-metal-schlagzeugern-a-b6375d47-788e-42db-8048-b0b58e7fef8d#ref=rss",
-    "source_domain": "www.spiegel.de",
-    "article_title": "»Spinal Tap«-Phänomen: Forscher widerlegen Fluch auf Heavy-Metal-Schlagzeugern - DER SPIEGEL",
-    "risk_score": 0,
-    "risk_category": "LOW",
-    "has_factcheck": false,
-    "factcheck_rating": null,
-    "factcheck_source": null,
-    "source_type": "mainstream",
-    "checked_at": "2026-12-17T12:34:22.125378"
-  },
-  {
-    "claim": "Ich habe sehr gute Erinnerungen an den FC Bayern und verdanke diesem Verein viel«, sagte der 38-Jährige laut polnischen Medien bei der Enthüllung eines Wandgemäldes in Warschau",
-    "source_url": "https://www.spiegel.de/sport/fussball/fussball-bundesliga-robert-lewandowski-bringt-sich-als-kane-vertreter-beim-fc-bayern-muenchen-ins-gespraech-a-c14d8b88-7ef4-46d6-ade1-115c73664ab9#ref=rss",
-    "source_domain": "www.spiegel.de",
-    "article_title": "Fußball-Bundesliga: Robert Lewandowski bringt sich als Kane-Vertreter beim FC Bayern München ins Ges",
-    "risk_score": 0,
-    "risk_category": "LOW",
-    "has_factcheck": false,
-    "factcheck_rating": null,
-    "factcheck_source": null,
-    "source_type": "mainstream",
-    "checked_at": "2026-12-17T12:34:22.788733"
+    "checked_at": "2026-12-17T21:52:51.942155"
   },
   {
     "claim": "de Wöchentlich den SPIEGEL als E-Paper lesen Laufzeit 12 Wochen, über 50 % sparen Für 2,99 € pro Woche testen Sie haben bereits ein Digital-Abo",
-    "source_url": "https://www.spiegel.de/kultur/dune-3-mit-timothee-chalamet-naeher-ist-das-actionkino-den-graeueln-echter-kriege-noch-nicht-gekommen-a-1772338c-dff9-45ff-a315-a97a44c6fb00#ref=rss",
+    "source_url": "https://www.spiegel.de/ausland/grossbritannien-andy-burnham-plant-abschaffung-des-oberhauses-a-527cc2ec-e9a4-431e-9287-22e1fb53fff0#ref=rss",
     "source_domain": "www.spiegel.de",
-    "article_title": "»Dune 3« mit Timothée Chalamet: Näher ist das Actionkino den Gräueln echter Kriege noch nicht gekomm",
+    "article_title": "Großbritannien: Andy Burnham plant Abschaffung des Oberhauses - DER SPIEGEL",
     "risk_score": 0,
     "risk_category": "LOW",
     "has_factcheck": false,
     "factcheck_rating": null,
     "factcheck_source": null,
     "source_type": "mainstream",
-    "checked_at": "2026-12-17T12:34:24.047872"
+    "checked_at": "2026-12-17T21:52:53.380350"
   },
   {
-    "claim": "This video can not be playedFigure caption, BBC income could rise with new fee but questions remainBBC Verify estimates that if 90% of households pay the full new fee, the BBC would receive Â£3",
-    "source_url": "https://www.bbc.co.uk/news/articles/cqpv99ky8l7vo?at_medium=RSS&amp;at_campaign=rss",
-    "source_domain": "www.bbc.co.uk",
-    "article_title": "BBC board discussing Â£150 licence fee plan as director general welcomes &#x27;clarity&#x27; - BBC N",
+    "claim": "Daraufhin habe Trump sie nun aus dem Amt entlassen, wie aus dem Weißen Haus bestätigt wurde",
+    "source_url": "https://www.spiegel.de/ausland/donald-trump-feuert-uno-vizebotschafterin-tammy-bruce-a-b4f53789-04bd-441c-9fe5-2c2711acf2f2#ref=rss",
+    "source_domain": "www.spiegel.de",
+    "article_title": "Donald Trump feuert Uno-Vizebotschafterin Tammy Bruce - DER SPIEGEL",
     "risk_score": 0,
     "risk_category": "LOW",
     "has_factcheck": false,
     "factcheck_rating": null,
     "factcheck_source": null,
     "source_type": "mainstream",
-    "checked_at": "2026-12-17T12:34:24.728595"
+    "checked_at": "2026-12-17T21:52:54.050633"
   },
   {
-    "claim": "Current exemptions will remain, including free licences for those aged 75 or over who receive pension credit and a 50% reduction for the registered blind",
-    "source_url": "https://www.bbc.co.uk/news/articles/cqpv99ky8l7vo?at_medium=RSS&amp;at_campaign=rss",
-    "source_domain": "www.bbc.co.uk",
-    "article_title": "BBC board discussing Â£150 licence fee plan as director general welcomes &#x27;clarity&#x27; - BBC N",
-    "risk_score": 0,
+    "claim": "»Vom kleinen Thal in die große Welt – und immer wieder zurück nach Österreich«, heißt es von der Post: »Mit 80 blickt Arnold Schwarzenegger nicht nur auf eine außergewöhnliche Geschichte zurück",
+    "source_url": "https://www.spiegel.de/panorama/leute/arnold-schwarzenegger-oesterreichs-post-veroeffentlicht-sonderbriefmarke-a-d48f9102-6660-43c6-9cf5-5fba46e1b573#ref=rss",
+    "source_domain": "www.spiegel.de",
+    "article_title": "Arnold Schwarzenegger: Österreichs Post veröffentlicht Sonderbriefmarke - DER SPIEGEL",
+    "risk_score": 0.1,
     "risk_category": "LOW",
     "has_factcheck": false,
     "factcheck_rating": null,
     "factcheck_source": null,
     "source_type": "mainstream",
-    "checked_at": "2026-12-17T12:34:24.805123"
+    "checked_at": "2026-12-17T21:52:54.718442"
   },
   {
-    "claim": "One of the most common forms of anxiety, it is thought to affect up to 12% of the population and presents more commonly in women",
-    "source_url": "https://www.bbc.co.uk/news/articles/c6d71p8139wwo?at_medium=RSS&amp;at_campaign=rss",
-    "source_domain": "www.bbc.co.uk",
-    "article_title": "&#x27;I panic at parties&#x27;: How to cope with social anxiety at Christmas - BBC News",
+    "claim": "Laut der US-Verfassung tritt das Gesetz nun automatisch in Kraft – ohne Unterschrift des Präsidenten",
+    "source_url": "https://www.spiegel.de/ausland/epstein-akten-auch-us-senat-ueberstimmt-trumps-epstein-veto-a-5020c62e-5eae-430f-a9e4-3da733ba7abd#ref=rss",
+    "source_domain": "www.spiegel.de",
+    "article_title": "Epstein-Akten :Auch US-Senat überstimmt Trumps Epstein-Veto - DER SPIEGEL",
     "risk_score": 0,
     "risk_category": "LOW",
     "has_factcheck": false,
     "factcheck_rating": null,
     "factcheck_source": null,
     "source_type": "mainstream",
-    "checked_at": "2026-12-17T12:34:25.013841"
+    "checked_at": "2026-12-17T21:52:56.101373"
   },
   {
-    "claim": "She pays in 5% of her salary from her marketing job, and she also makes additional ad hoc deposits from her jewellery earnings",
-    "source_url": "https://www.bbc.co.uk/news/articles/c63rg228pjrpo?at_medium=RSS&amp;at_campaign=rss",
-    "source_domain": "www.bbc.co.uk",
-    "article_title": "My Â£83 a year pension forecast was a shock - it&#x27;s never too late to start saving - BBC News",
+    "claim": "Das bestätigte eine Sprecherin der Behörde",
+    "source_url": "https://www.spiegel.de/politik/fluechtlinge-aus-syrien-bundesamt-fuer-migration-prueft-verschaerfung-der-asylkriterien-fuer-syrer-a-92ed1dc8-462b-4e32-8f43-e26a8d611a67#ref=rss",
+    "source_domain": "www.spiegel.de",
+    "article_title": "Flüchtlinge aus Syrien: Bundesamt für Migration prüft Verschärfung der Asylkriterien für Syrer - DER",
     "risk_score": 0,
     "risk_category": "LOW",
     "has_factcheck": false,
     "factcheck_rating": null,
     "factcheck_source": null,
     "source_type": "mainstream",
-    "checked_at": "2026-12-17T12:34:25.125611"
+    "checked_at": "2026-12-17T21:52:56.793757"
   },
   {
-    "claim": "About 18 million people, 45% of working-age adults, are not saving into a pension at all, the Pensions Commission warned earlier this year",
-    "source_url": "https://www.bbc.co.uk/news/articles/c63rg228pjrpo?at_medium=RSS&amp;at_campaign=rss",
-    "source_domain": "www.bbc.co.uk",
-    "article_title": "My Â£83 a year pension forecast was a shock - it&#x27;s never too late to start saving - BBC News",
+    "claim": "de Wöchentlich den SPIEGEL als E-Paper lesen Laufzeit 12 Wochen, über 50 % sparen Für 2,99 € pro Woche testen Sie haben bereits ein Digital-Abo",
+    "source_url": "https://www.spiegel.de/kultur/musik/von-last-christmas-bis-stille-nacht-kueren-sie-ihren-lieblings-weihnachtssong-a-7b942153-b6e4-4181-a454-901bcd0d87b6#ref=rss",
+    "source_domain": "www.spiegel.de",
+    "article_title": "Von »Last Christmas« bis »Stille Nacht«: Küren Sie Ihren Lieblings-Weihnachtssong - DER SPIEGEL",
     "risk_score": 0,
     "risk_category": "LOW",
     "has_factcheck": false,
     "factcheck_rating": null,
     "factcheck_source": null,
     "source_type": "mainstream",
-    "checked_at": "2026-12-17T12:34:25.194975"
+    "checked_at": "2026-12-17T21:52:57.580563"
+  },
+  {
+    "claim": "de Wöchentlich den SPIEGEL als E-Paper lesen Laufzeit 12 Wochen, über 50 % sparen Für 2,99 € pro Woche testen Sie haben bereits ein Digital-Abo",
+    "source_url": "https://www.spiegel.de/netzwelt/apps/ein-hinweis-auf-die-bildschirmzeit-den-man-mit-einem-klick-wegwischen-kann-duerfte-kaum-ausreichen-a-048ad6ed-d3f3-44de-98d4-b5f9aa26f0d4#ref=rss",
+    "source_domain": "www.spiegel.de",
+    "article_title": "Ihr Kind hängt am Smartphone wie ein Zombie? Jetzt muss TikTok eine Miliardenstrafe dafür zahlen - D",
+    "risk_score": 0,
+    "risk_category": "LOW",
+    "has_factcheck": false,
+    "factcheck_rating": null,
+    "factcheck_source": null,
+    "source_type": "mainstream",
+    "checked_at": "2026-12-17T21:52:58.245740"
+  },
+  {
+    "claim": "de Wöchentlich den SPIEGEL als E-Paper lesen Laufzeit 12 Wochen, über 50 % sparen Für 2,99 € pro Woche testen Sie haben bereits ein Digital-Abo",
+    "source_url": "https://www.spiegel.de/politik/deutschland/ruestungsausgaben-verteidigungsministerium-rechtfertigt-abbruch-des-fregattenprojekts-a-b978feb6-a4d9-4cb4-b9a9-857a944e16c1#ref=rss",
+    "source_domain": "www.spiegel.de",
+    "article_title": "Rüstungsausgaben: Verteidigungsministerium rechtfertigt Abbruch des Fregattenprojekts - DER SPIEGEL",
+    "risk_score": 0,
+    "risk_category": "LOW",
+    "has_factcheck": false,
+    "factcheck_rating": null,
+    "factcheck_source": null,
+    "source_type": "mainstream",
+    "checked_at": "2026-12-17T21:52:58.931296"
+  },
+  {
+    "claim": "de Wöchentlich den SPIEGEL als E-Paper lesen Laufzeit 12 Wochen, über 50 % sparen Für 2,99 € pro Woche testen Sie haben bereits ein Digital-Abo",
+    "source_url": "https://www.spiegel.de/kultur/kino/avengers-doomsday-diese-marvel-filme-sollten-sie-vor-dem-kinobesuch-sehen-a-4ce8b30c-19bb-46e3-b41a-855010129ee6#ref=rss",
+    "source_domain": "www.spiegel.de",
+    "article_title": "»Avengers: Doomsday«: Diese Marvel-Filme sollten Sie vor dem Kinobesuch sehen - DER SPIEGEL",
+    "risk_score": 0,
+    "risk_category": "LOW",
+    "has_factcheck": false,
+    "factcheck_rating": null,
+    "factcheck_source": null,
+    "source_type": "mainstream",
+    "checked_at": "2026-12-17T21:52:59.608959"
+  },
+  {
+    "claim": "Around 70% of older people and care home residents have taken up the offer of a free jab in England, according to latest counts",
+    "source_url": "https://www.bbc.co.uk/news/articles/cjn500kqv4l5o?at_medium=RSS&amp;at_campaign=rss",
+    "source_domain": "www.bbc.co.uk",
+    "article_title": "Flu warning ahead of Christmas parties  - BBC News",
+    "risk_score": 0,
+    "risk_category": "LOW",
+    "has_factcheck": false,
+    "factcheck_rating": null,
+    "factcheck_source": null,
+    "source_type": "mainstream",
+    "checked_at": "2026-12-17T21:53:01.216337"
+  },
+  {
+    "claim": "But uptake among other adults with underlying health conditions has been much lower, at just under 39%",
+    "source_url": "https://www.bbc.co.uk/news/articles/cjn500kqv4l5o?at_medium=RSS&amp;at_campaign=rss",
+    "source_domain": "www.bbc.co.uk",
+    "article_title": "Flu warning ahead of Christmas parties  - BBC News",
+    "risk_score": 0,
+    "risk_category": "LOW",
+    "has_factcheck": false,
+    "factcheck_rating": null,
+    "factcheck_source": null,
+    "source_type": "mainstream",
+    "checked_at": "2026-12-17T21:53:01.508389"
+  },
+  {
+    "claim": "The FRLD said 70% of the approved funding would go to small island nations and least developed countries",
+    "source_url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&amp;at_campaign=rss",
+    "source_domain": "www.bbc.co.uk",
+    "article_title": "Five countries first to receive cash from UN loss and damage climate fund - BBC News",
+    "risk_score": 0,
+    "risk_category": "LOW",
+    "has_factcheck": false,
+    "factcheck_rating": null,
+    "factcheck_source": null,
+    "source_type": "mainstream",
+    "checked_at": "2026-12-17T21:53:01.602191"
+  },
+  {
+    "claim": "This is an increase of 35% and the highest figure since 2012/13",
+    "source_url": "https://www.bbc.co.uk/news/articles/cmp866zy9ydjo?at_medium=RSS&amp;at_campaign=rss",
+    "source_domain": "www.bbc.co.uk",
+    "article_title": "How might Burnham&#x27;s 10-year plan affect you? - BBC News",
+    "risk_score": 0,
+    "risk_category": "LOW",
+    "has_factcheck": false,
+    "factcheck_rating": null,
+    "factcheck_source": null,
+    "source_type": "mainstream",
+    "checked_at": "2026-12-17T21:53:01.890762"
+  },
+  {
+    "claim": "5% of GDP by 2035, which would cost an extra Â£25bn a year",
+    "source_url": "https://www.bbc.co.uk/news/articles/cwvg22nvemm7o?at_medium=RSS&amp;at_campaign=rss",
+    "source_domain": "www.bbc.co.uk",
+    "article_title": "Does Andy Burnhamâs 10-year plan add up? - BBC News",
+    "risk_score": 0,
+    "risk_category": "LOW",
+    "has_factcheck": false,
+    "factcheck_rating": null,
+    "factcheck_source": null,
+    "source_type": "mainstream",
+    "checked_at": "2026-12-17T21:53:01.999596"
   }
 ]
